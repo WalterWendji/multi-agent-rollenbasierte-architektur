@@ -19,14 +19,14 @@ from agent import RoleBasedAgent, RoleBasedDispatcher
 
 def create_task_class_a() -> List[Task]:
     return [
-        Task(task_id="A1", name="Requirements Analysis", complexity=0.5),
-        Task(task_id="A2", name="System Design",         complexity=0.6, dependencies=["A1"]),
-        Task(task_id="A3", name="Modul A Development",   complexity=0.8, dependencies=["A2"]),
-        Task(task_id="A4", name="Modul B Development",   complexity=0.7, dependencies=["A2"]),
-        Task(task_id="A5", name="Modul C Development",   complexity=0.9, dependencies=["A2"]),
-        Task(task_id="A6", name="Integration",           complexity=0.6, dependencies=["A3", "A4", "A5"]),
-        Task(task_id="A7", name="System Testing",        complexity=0.5, dependencies=["A6"]),
-        Task(task_id="A8", name="Deployment",            complexity=0.3, dependencies=["A7"]),
+        Task(task_id="A1", name="Requirements Analysis", complexity=0.5, required_role="analyst"),
+        Task(task_id="A2", name="System Design",         complexity=0.6, dependencies=["A1"], required_role="analyst"),
+        Task(task_id="A3", name="Modul A Development",   complexity=0.8, dependencies=["A2"], required_role="developer"),
+        Task(task_id="A4", name="Modul B Development",   complexity=0.7, dependencies=["A2"], required_role="developer"),
+        Task(task_id="A5", name="Modul C Development",   complexity=0.9, dependencies=["A2"], required_role="developer"),
+        Task(task_id="A6", name="Integration",           complexity=0.6, dependencies=["A3", "A4", "A5"], required_role="ops"),
+        Task(task_id="A7", name="System Testing",        complexity=0.5, dependencies=["A6"], required_role="ops"),
+        Task(task_id="A8", name="Deployment",            complexity=0.3, dependencies=["A7"], required_role="ops"),
     ]
 
 
