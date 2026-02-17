@@ -4,10 +4,13 @@ Implementierung einer flachen, rollenbasierten Multi-Agenten-Architektur mit zen
 
 ## Architektur-Übersicht
 
+Die Topologie variiert je nach Aufgabenklasse – der Dispatcher bleibt zentral, die Rollengruppen ändern sich.
+
+### Klasse A – Sequenzielles Projekt
+
 ```
                     ┌─────────────────┐
                     │   Dispatcher    │
-                    │ (zentral)       │
                     └────────┬────────┘
                              │
          ┌───────────────────┼───────────────────┐
@@ -16,7 +19,34 @@ Implementierung einer flachen, rollenbasierten Multi-Agenten-Architektur mit zen
     │ analyst │         │developer│         │   ops   │
     │ -0, -1  │         │ -0..-2  │         │ -0, -1  │
     └─────────┘         └─────────┘         └─────────┘
-         Rollengruppen (flach, kein Baum)
+```
+
+### Klasse B – Rollenbasiertes Review
+
+```
+                    ┌─────────────────┐
+                    │   Dispatcher    │
+                    └────────┬────────┘
+                             │
+    ┌────────┬────────┬────────┬────────┬────────┬──────────┐
+    │security│perform.│usability│ quality│  arch  │generalist│
+    │-expert │-expert │-expert │-expert │-expert │ (worker) │
+    └────────┴────────┴────────┴────────┴────────┴──────────┘
+```
+
+### Klasse C – Ressourcenallokation
+
+```
+                    ┌─────────────────┐
+                    │   Dispatcher    │
+                    └────────┬────────┘
+                             │
+         ┌───────────┬───────┼───────┬───────────┐
+         │           │       │       │           │
+    ┌────▼────┐ ┌────▼────┐ ┌────▼────┐ ┌────▼────┐
+    │ worker-0│ │ worker-1│ │ worker-2│ │ worker-3│
+    └─────────┘ └─────────┘ └─────────┘ └─────────┘
+              Homogener Worker-Pool (4 Agenten)
 ```
 
 ### Kernprinzipien
