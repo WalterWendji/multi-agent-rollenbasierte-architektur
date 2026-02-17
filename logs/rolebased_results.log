@@ -1,762 +1,764 @@
-2026-02-13 21:22:08,457 [MainThread] 
+2026-02-14 14:48:37,920 [MainThread] 
 >>> Durchlauf 1/5 fuer Aufgabenklasse A
-2026-02-13 21:22:08,459 [MainThread] 
+2026-02-14 14:48:37,921 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 8 Aufgaben
 ============================================================
-2026-02-13 21:22:08,459 [ThreadPoolExecutor-0_0] Dispatcher -> 'analyst-0' (role=analyst) fuer 'Requirements Analysis' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:08,937 [MainThread]   Task 'Requirements Analysis' done (completed)
-2026-02-13 21:22:08,961 [ThreadPoolExecutor-0_1] Dispatcher -> 'analyst-0' (role=analyst) fuer 'System Design' (wait=0.502s, find=0.000s)
-2026-02-13 21:22:09,578 [MainThread]   Task 'System Design' done (completed)
-2026-02-13 21:22:09,614 [ThreadPoolExecutor-0_3] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul B Development' (wait=1.153s, find=0.000s)
-2026-02-13 21:22:09,614 [ThreadPoolExecutor-0_2] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul A Development' (wait=1.154s, find=0.000s)
-2026-02-13 21:22:09,616 [ThreadPoolExecutor-0_4] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul C Development' (wait=1.155s, find=0.000s)
-2026-02-13 21:22:10,269 [MainThread]   Task 'Modul A Development' done (completed)
-2026-02-13 21:22:10,272 [MainThread]   Task 'Modul B Development' done (completed)
-2026-02-13 21:22:10,272 [MainThread]   Task 'Modul C Development' done (completed)
-2026-02-13 21:22:10,318 [ThreadPoolExecutor-0_5] Dispatcher -> 'ops-0' (role=ops) fuer 'Integration' (wait=1.857s, find=0.000s)
-2026-02-13 21:22:10,926 [MainThread]   Task 'Integration' done (completed)
-2026-02-13 21:22:10,970 [ThreadPoolExecutor-0_6] Dispatcher -> 'ops-0' (role=ops) fuer 'System Testing' (wait=2.509s, find=0.000s)
-2026-02-13 21:22:11,464 [MainThread]   Task 'System Testing' done (completed)
-2026-02-13 21:22:11,472 [ThreadPoolExecutor-0_7] Dispatcher -> 'ops-0' (role=ops) fuer 'Deployment' (wait=3.011s, find=0.000s)
-2026-02-13 21:22:11,790 [MainThread]   Task 'Deployment' done (completed)
-2026-02-13 21:22:11,791 [MainThread] 
+2026-02-14 14:48:37,922 [ThreadPoolExecutor-0_0] Dispatcher -> 'analyst-0' (role=analyst) fuer 'Requirements Analysis' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:38,375 [MainThread]   Task 'Requirements Analysis' done (completed)
+2026-02-14 14:48:38,423 [ThreadPoolExecutor-0_1] Dispatcher -> 'analyst-0' (role=analyst) fuer 'System Design' (wait=0.501s, find=0.000s)
+2026-02-14 14:48:39,081 [MainThread]   Task 'System Design' done (completed)
+2026-02-14 14:48:39,125 [ThreadPoolExecutor-0_3] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul B Development' (wait=1.202s, find=0.000s)
+2026-02-14 14:48:39,125 [ThreadPoolExecutor-0_2] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul A Development' (wait=1.203s, find=0.000s)
+2026-02-14 14:48:39,126 [ThreadPoolExecutor-0_4] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul C Development' (wait=1.203s, find=0.000s)
+2026-02-14 14:48:39,766 [MainThread]   Task 'Modul A Development' done (completed)
+2026-02-14 14:48:39,766 [MainThread]   Task 'Modul B Development' done (completed)
+2026-02-14 14:48:39,843 [MainThread]   Task 'Modul C Development' done (completed)
+2026-02-14 14:48:39,877 [ThreadPoolExecutor-0_5] Dispatcher -> 'ops-0' (role=ops) fuer 'Integration' (wait=1.953s, find=0.000s)
+2026-02-14 14:48:40,565 [MainThread]   Task 'Integration' done (completed)
+2026-02-14 14:48:40,580 [ThreadPoolExecutor-0_6] Dispatcher -> 'ops-0' (role=ops) fuer 'System Testing' (wait=2.656s, find=0.000s)
+2026-02-14 14:48:41,179 [MainThread]   Task 'System Testing' done (completed)
+2026-02-14 14:48:41,182 [ThreadPoolExecutor-0_7] Dispatcher -> 'ops-0' (role=ops) fuer 'Deployment' (wait=3.257s, find=0.000s)
+2026-02-14 14:48:41,519 [MainThread]   Task 'Deployment' done (completed)
+2026-02-14 14:48:41,520 [MainThread] 
 ============================================================
-2026-02-13 21:22:11,791 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Rollenbasiert)
-2026-02-13 21:22:11,791 [MainThread] ============================================================
-2026-02-13 21:22:11,792 [MainThread]   Gesamtlatenz:              3.332s
-2026-02-13 21:22:11,792 [MainThread]   Aufgaben gesamt:           8
-2026-02-13 21:22:11,792 [MainThread]   Aufgaben abgeschlossen:    8
-2026-02-13 21:22:11,792 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:11,792 [MainThread]   Nachrichten gesamt:        16
-2026-02-13 21:22:11,793 [MainThread]   Delegations-Overhead:      11.340s
-2026-02-13 21:22:11,793 [MainThread]   Bottleneck-Events:         226
-2026-02-13 21:22:11,793 [MainThread]   Agenten eingesetzt:        7
-2026-02-13 21:22:11,793 [MainThread] 
+2026-02-14 14:48:41,520 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Rollenbasiert)
+2026-02-14 14:48:41,520 [MainThread] ============================================================
+2026-02-14 14:48:41,520 [MainThread]   Gesamtlatenz:              3.599s
+2026-02-14 14:48:41,520 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 14:48:41,521 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 14:48:41,521 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:48:41,521 [MainThread]   Nachrichten gesamt:        16
+2026-02-14 14:48:41,521 [MainThread]   Delegations-Overhead:      11.976s
+2026-02-14 14:48:41,521 [MainThread]   Bottleneck-Events:         239
+2026-02-14 14:48:41,521 [MainThread]   Agenten eingesetzt:        7
+2026-02-14 14:48:41,522 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:11,793 [MainThread]     analyst-0: 32.8%
-2026-02-13 21:22:11,793 [MainThread]     analyst-1: 0.0%
-2026-02-13 21:22:11,794 [MainThread]     developer-0: 57.6%
-2026-02-13 21:22:11,794 [MainThread]     developer-1: 0.0%
-2026-02-13 21:22:11,794 [MainThread]     developer-2: 0.0%
-2026-02-13 21:22:11,794 [MainThread]     ops-0: 42.6%
-2026-02-13 21:22:11,794 [MainThread]     ops-1: 0.0%
-2026-02-13 21:22:11,795 [MainThread] 
-  Durchschnittl. Auslastung:  19.0%
-2026-02-13 21:22:11,795 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:11,795 [MainThread]   Durchsatz:                  2.40 Aufgaben/s
-2026-02-13 21:22:11,795 [MainThread] ============================================================
+2026-02-14 14:48:41,522 [MainThread]     analyst-0: 30.8%
+2026-02-14 14:48:41,522 [MainThread]     analyst-1: 0.0%
+2026-02-14 14:48:41,522 [MainThread]     developer-0: 53.8%
+2026-02-14 14:48:41,522 [MainThread]     developer-1: 0.0%
+2026-02-14 14:48:41,522 [MainThread]     developer-2: 0.0%
+2026-02-14 14:48:41,522 [MainThread]     ops-0: 45.1%
+2026-02-14 14:48:41,523 [MainThread]     ops-1: 0.0%
+2026-02-14 14:48:41,523 [MainThread] 
+  Durchschnittl. Auslastung:  18.5%
+2026-02-14 14:48:41,523 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:48:41,523 [MainThread]   Durchsatz:                  2.22 Aufgaben/s
+2026-02-14 14:48:41,523 [MainThread] ============================================================
 
-2026-02-13 21:22:11,795 [MainThread] 
+2026-02-14 14:48:41,523 [MainThread] 
 >>> Durchlauf 2/5 fuer Aufgabenklasse A
-2026-02-13 21:22:11,796 [MainThread] 
+2026-02-14 14:48:41,524 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 8 Aufgaben
 ============================================================
-2026-02-13 21:22:11,797 [ThreadPoolExecutor-1_0] Dispatcher -> 'analyst-0' (role=analyst) fuer 'Requirements Analysis' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:12,271 [MainThread]   Task 'Requirements Analysis' done (completed)
-2026-02-13 21:22:12,299 [ThreadPoolExecutor-1_1] Dispatcher -> 'analyst-0' (role=analyst) fuer 'System Design' (wait=0.502s, find=0.000s)
-2026-02-13 21:22:12,955 [MainThread]   Task 'System Design' done (completed)
-2026-02-13 21:22:13,002 [ThreadPoolExecutor-1_2] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul A Development' (wait=1.204s, find=0.000s)
-2026-02-13 21:22:13,002 [ThreadPoolExecutor-1_3] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul B Development' (wait=1.203s, find=0.000s)
-2026-02-13 21:22:13,002 [ThreadPoolExecutor-1_4] Dispatcher -> 'developer-1' (role=developer) fuer 'Modul C Development' (wait=1.203s, find=0.000s)
-2026-02-13 21:22:13,763 [MainThread]   Task 'Modul A Development' done (completed)
-2026-02-13 21:22:13,763 [MainThread]   Task 'Modul B Development' done (completed)
-2026-02-13 21:22:13,764 [MainThread]   Task 'Modul C Development' done (completed)
-2026-02-13 21:22:13,805 [ThreadPoolExecutor-1_5] Dispatcher -> 'ops-0' (role=ops) fuer 'Integration' (wait=2.006s, find=0.000s)
-2026-02-13 21:22:14,325 [MainThread]   Task 'Integration' done (completed)
-2026-02-13 21:22:14,358 [ThreadPoolExecutor-1_6] Dispatcher -> 'ops-0' (role=ops) fuer 'System Testing' (wait=2.558s, find=0.000s)
-2026-02-13 21:22:14,949 [MainThread]   Task 'System Testing' done (completed)
-2026-02-13 21:22:14,960 [ThreadPoolExecutor-1_7] Dispatcher -> 'ops-0' (role=ops) fuer 'Deployment' (wait=3.160s, find=0.000s)
-2026-02-13 21:22:15,257 [MainThread]   Task 'Deployment' done (completed)
-2026-02-13 21:22:15,258 [MainThread] 
+2026-02-14 14:48:41,525 [ThreadPoolExecutor-1_0] Dispatcher -> 'analyst-0' (role=analyst) fuer 'Requirements Analysis' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:42,013 [MainThread]   Task 'Requirements Analysis' done (completed)
+2026-02-14 14:48:42,027 [ThreadPoolExecutor-1_1] Dispatcher -> 'analyst-0' (role=analyst) fuer 'System Design' (wait=0.501s, find=0.000s)
+2026-02-14 14:48:42,736 [MainThread]   Task 'System Design' done (completed)
+2026-02-14 14:48:42,779 [ThreadPoolExecutor-1_3] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul B Development' (wait=1.252s, find=0.000s)
+2026-02-14 14:48:42,779 [ThreadPoolExecutor-1_2] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul A Development' (wait=1.253s, find=0.000s)
+2026-02-14 14:48:42,780 [ThreadPoolExecutor-1_4] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul C Development' (wait=1.252s, find=0.000s)
+2026-02-14 14:48:43,420 [MainThread]   Task 'Modul A Development' done (completed)
+2026-02-14 14:48:43,471 [MainThread]   Task 'Modul B Development' done (completed)
+2026-02-14 14:48:43,471 [MainThread]   Task 'Modul C Development' done (completed)
+2026-02-14 14:48:43,482 [ThreadPoolExecutor-1_5] Dispatcher -> 'ops-0' (role=ops) fuer 'Integration' (wait=1.954s, find=0.000s)
+2026-02-14 14:48:43,970 [MainThread]   Task 'Integration' done (completed)
+2026-02-14 14:48:43,983 [ThreadPoolExecutor-1_6] Dispatcher -> 'ops-0' (role=ops) fuer 'System Testing' (wait=2.455s, find=0.000s)
+2026-02-14 14:48:44,547 [MainThread]   Task 'System Testing' done (completed)
+2026-02-14 14:48:44,585 [ThreadPoolExecutor-1_7] Dispatcher -> 'ops-0' (role=ops) fuer 'Deployment' (wait=3.056s, find=0.000s)
+2026-02-14 14:48:44,925 [MainThread]   Task 'Deployment' done (completed)
+2026-02-14 14:48:44,925 [MainThread] 
 ============================================================
-2026-02-13 21:22:15,258 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Rollenbasiert)
-2026-02-13 21:22:15,258 [MainThread] ============================================================
-2026-02-13 21:22:15,258 [MainThread]   Gesamtlatenz:              3.462s
-2026-02-13 21:22:15,258 [MainThread]   Aufgaben gesamt:           8
-2026-02-13 21:22:15,258 [MainThread]   Aufgaben abgeschlossen:    8
-2026-02-13 21:22:15,259 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:15,259 [MainThread]   Nachrichten gesamt:        16
-2026-02-13 21:22:15,259 [MainThread]   Delegations-Overhead:      11.835s
-2026-02-13 21:22:15,259 [MainThread]   Bottleneck-Events:         236
-2026-02-13 21:22:15,259 [MainThread]   Agenten eingesetzt:        7
-2026-02-13 21:22:15,260 [MainThread] 
+2026-02-14 14:48:44,925 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Rollenbasiert)
+2026-02-14 14:48:44,925 [MainThread] ============================================================
+2026-02-14 14:48:44,926 [MainThread]   Gesamtlatenz:              3.401s
+2026-02-14 14:48:44,926 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 14:48:44,926 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 14:48:44,926 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:48:44,926 [MainThread]   Nachrichten gesamt:        16
+2026-02-14 14:48:44,927 [MainThread]   Delegations-Overhead:      11.724s
+2026-02-14 14:48:44,927 [MainThread]   Bottleneck-Events:         234
+2026-02-14 14:48:44,927 [MainThread]   Agenten eingesetzt:        7
+2026-02-14 14:48:44,927 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:15,260 [MainThread]     analyst-0: 32.6%
-2026-02-13 21:22:15,260 [MainThread]     analyst-1: 0.0%
-2026-02-13 21:22:15,260 [MainThread]     developer-0: 37.5%
-2026-02-13 21:22:15,260 [MainThread]     developer-1: 19.4%
-2026-02-13 21:22:15,260 [MainThread]     developer-2: 0.0%
-2026-02-13 21:22:15,261 [MainThread]     ops-0: 40.6%
-2026-02-13 21:22:15,261 [MainThread]     ops-1: 0.0%
-2026-02-13 21:22:15,261 [MainThread] 
-  Durchschnittl. Auslastung:  18.6%
-2026-02-13 21:22:15,261 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:15,261 [MainThread]   Durchsatz:                  2.31 Aufgaben/s
-2026-02-13 21:22:15,262 [MainThread] ============================================================
+2026-02-14 14:48:44,927 [MainThread]     analyst-0: 35.2%
+2026-02-14 14:48:44,928 [MainThread]     analyst-1: 0.0%
+2026-02-14 14:48:44,928 [MainThread]     developer-0: 58.9%
+2026-02-14 14:48:44,928 [MainThread]     developer-1: 0.0%
+2026-02-14 14:48:44,928 [MainThread]     developer-2: 0.0%
+2026-02-14 14:48:44,928 [MainThread]     ops-0: 40.9%
+2026-02-14 14:48:44,929 [MainThread]     ops-1: 0.0%
+2026-02-14 14:48:44,929 [MainThread] 
+  Durchschnittl. Auslastung:  19.3%
+2026-02-14 14:48:44,929 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:48:44,929 [MainThread]   Durchsatz:                  2.35 Aufgaben/s
+2026-02-14 14:48:44,929 [MainThread] ============================================================
 
-2026-02-13 21:22:15,262 [MainThread] 
+2026-02-14 14:48:44,929 [MainThread] 
 >>> Durchlauf 3/5 fuer Aufgabenklasse A
-2026-02-13 21:22:15,262 [MainThread] 
+2026-02-14 14:48:44,930 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 8 Aufgaben
 ============================================================
-2026-02-13 21:22:15,263 [ThreadPoolExecutor-2_0] Dispatcher -> 'analyst-0' (role=analyst) fuer 'Requirements Analysis' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:15,859 [MainThread]   Task 'Requirements Analysis' done (completed)
-2026-02-13 21:22:15,865 [ThreadPoolExecutor-2_1] Dispatcher -> 'analyst-0' (role=analyst) fuer 'System Design' (wait=0.602s, find=0.000s)
-2026-02-13 21:22:16,573 [MainThread]   Task 'System Design' done (completed)
-2026-02-13 21:22:16,618 [ThreadPoolExecutor-2_2] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul A Development' (wait=1.353s, find=0.000s)
-2026-02-13 21:22:16,618 [ThreadPoolExecutor-2_3] Dispatcher -> 'developer-1' (role=developer) fuer 'Modul B Development' (wait=1.353s, find=0.000s)
-2026-02-13 21:22:16,618 [ThreadPoolExecutor-2_4] Dispatcher -> 'developer-2' (role=developer) fuer 'Modul C Development' (wait=1.353s, find=0.000s)
-2026-02-13 21:22:17,374 [MainThread]   Task 'Modul A Development' done (completed)
-2026-02-13 21:22:17,374 [MainThread]   Task 'Modul B Development' done (completed)
-2026-02-13 21:22:17,375 [MainThread]   Task 'Modul C Development' done (completed)
-2026-02-13 21:22:17,422 [ThreadPoolExecutor-2_5] Dispatcher -> 'ops-0' (role=ops) fuer 'Integration' (wait=2.156s, find=0.000s)
-2026-02-13 21:22:18,127 [MainThread]   Task 'Integration' done (completed)
-2026-02-13 21:22:18,173 [ThreadPoolExecutor-2_6] Dispatcher -> 'ops-0' (role=ops) fuer 'System Testing' (wait=2.907s, find=0.000s)
-2026-02-13 21:22:18,761 [MainThread]   Task 'System Testing' done (completed)
-2026-02-13 21:22:18,775 [ThreadPoolExecutor-2_7] Dispatcher -> 'ops-0' (role=ops) fuer 'Deployment' (wait=3.509s, find=0.000s)
-2026-02-13 21:22:19,046 [MainThread]   Task 'Deployment' done (completed)
-2026-02-13 21:22:19,047 [MainThread] 
+2026-02-14 14:48:44,931 [ThreadPoolExecutor-2_0] Dispatcher -> 'analyst-0' (role=analyst) fuer 'Requirements Analysis' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:45,384 [MainThread]   Task 'Requirements Analysis' done (completed)
+2026-02-14 14:48:45,432 [ThreadPoolExecutor-2_1] Dispatcher -> 'analyst-0' (role=analyst) fuer 'System Design' (wait=0.501s, find=0.000s)
+2026-02-14 14:48:46,098 [MainThread]   Task 'System Design' done (completed)
+2026-02-14 14:48:46,135 [ThreadPoolExecutor-2_2] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul A Development' (wait=1.202s, find=0.000s)
+2026-02-14 14:48:46,135 [ThreadPoolExecutor-2_3] Dispatcher -> 'developer-1' (role=developer) fuer 'Modul B Development' (wait=1.202s, find=0.000s)
+2026-02-14 14:48:46,135 [ThreadPoolExecutor-2_4] Dispatcher -> 'developer-2' (role=developer) fuer 'Modul C Development' (wait=1.202s, find=0.000s)
+2026-02-14 14:48:46,791 [MainThread]   Task 'Modul A Development' done (completed)
+2026-02-14 14:48:46,791 [MainThread]   Task 'Modul B Development' done (completed)
+2026-02-14 14:48:46,897 [MainThread]   Task 'Modul C Development' done (completed)
+2026-02-14 14:48:46,937 [ThreadPoolExecutor-2_5] Dispatcher -> 'ops-0' (role=ops) fuer 'Integration' (wait=2.004s, find=0.000s)
+2026-02-14 14:48:47,640 [MainThread]   Task 'Integration' done (completed)
+2026-02-14 14:48:47,689 [ThreadPoolExecutor-2_6] Dispatcher -> 'ops-0' (role=ops) fuer 'System Testing' (wait=2.756s, find=0.000s)
+2026-02-14 14:48:48,228 [MainThread]   Task 'System Testing' done (completed)
+2026-02-14 14:48:48,241 [ThreadPoolExecutor-2_7] Dispatcher -> 'ops-0' (role=ops) fuer 'Deployment' (wait=3.307s, find=0.000s)
+2026-02-14 14:48:48,526 [MainThread]   Task 'Deployment' done (completed)
+2026-02-14 14:48:48,526 [MainThread] 
 ============================================================
-2026-02-13 21:22:19,047 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Rollenbasiert)
-2026-02-13 21:22:19,047 [MainThread] ============================================================
-2026-02-13 21:22:19,047 [MainThread]   Gesamtlatenz:              3.785s
-2026-02-13 21:22:19,047 [MainThread]   Aufgaben gesamt:           8
-2026-02-13 21:22:19,048 [MainThread]   Aufgaben abgeschlossen:    8
-2026-02-13 21:22:19,048 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:19,048 [MainThread]   Nachrichten gesamt:        16
-2026-02-13 21:22:19,048 [MainThread]   Delegations-Overhead:      13.234s
-2026-02-13 21:22:19,048 [MainThread]   Bottleneck-Events:         264
-2026-02-13 21:22:19,049 [MainThread]   Agenten eingesetzt:        7
-2026-02-13 21:22:19,049 [MainThread] 
+2026-02-14 14:48:48,526 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Rollenbasiert)
+2026-02-14 14:48:48,526 [MainThread] ============================================================
+2026-02-14 14:48:48,526 [MainThread]   Gesamtlatenz:              3.596s
+2026-02-14 14:48:48,527 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 14:48:48,527 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 14:48:48,527 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:48:48,527 [MainThread]   Nachrichten gesamt:        16
+2026-02-14 14:48:48,527 [MainThread]   Delegations-Overhead:      12.176s
+2026-02-14 14:48:48,527 [MainThread]   Bottleneck-Events:         243
+2026-02-14 14:48:48,528 [MainThread]   Agenten eingesetzt:        7
+2026-02-14 14:48:48,528 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:19,049 [MainThread]     analyst-0: 34.4%
-2026-02-13 21:22:19,049 [MainThread]     analyst-1: 0.0%
-2026-02-13 21:22:19,049 [MainThread]     developer-0: 20.0%
-2026-02-13 21:22:19,050 [MainThread]     developer-1: 13.2%
-2026-02-13 21:22:19,050 [MainThread]     developer-2: 17.6%
-2026-02-13 21:22:19,050 [MainThread]     ops-0: 41.3%
-2026-02-13 21:22:19,050 [MainThread]     ops-1: 0.0%
-2026-02-13 21:22:19,051 [MainThread] 
-  Durchschnittl. Auslastung:  18.1%
-2026-02-13 21:22:19,051 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:19,051 [MainThread]   Durchsatz:                  2.11 Aufgaben/s
-2026-02-13 21:22:19,051 [MainThread] ============================================================
+2026-02-14 14:48:48,528 [MainThread]     analyst-0: 31.1%
+2026-02-14 14:48:48,528 [MainThread]     analyst-1: 0.0%
+2026-02-14 14:48:48,528 [MainThread]     developer-0: 18.2%
+2026-02-14 14:48:48,528 [MainThread]     developer-1: 14.3%
+2026-02-14 14:48:48,529 [MainThread]     developer-2: 21.2%
+2026-02-14 14:48:48,529 [MainThread]     ops-0: 42.4%
+2026-02-14 14:48:48,529 [MainThread]     ops-1: 0.0%
+2026-02-14 14:48:48,529 [MainThread] 
+  Durchschnittl. Auslastung:  18.2%
+2026-02-14 14:48:48,529 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:48:48,529 [MainThread]   Durchsatz:                  2.22 Aufgaben/s
+2026-02-14 14:48:48,529 [MainThread] ============================================================
 
-2026-02-13 21:22:19,051 [MainThread] 
+2026-02-14 14:48:48,530 [MainThread] 
 >>> Durchlauf 4/5 fuer Aufgabenklasse A
-2026-02-13 21:22:19,052 [MainThread] 
+2026-02-14 14:48:48,530 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 8 Aufgaben
 ============================================================
-2026-02-13 21:22:19,053 [ThreadPoolExecutor-3_0] Dispatcher -> 'analyst-0' (role=analyst) fuer 'Requirements Analysis' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:19,608 [MainThread]   Task 'Requirements Analysis' done (completed)
-2026-02-13 21:22:19,656 [ThreadPoolExecutor-3_1] Dispatcher -> 'analyst-0' (role=analyst) fuer 'System Design' (wait=0.602s, find=0.000s)
-2026-02-13 21:22:20,302 [MainThread]   Task 'System Design' done (completed)
-2026-02-13 21:22:20,308 [ThreadPoolExecutor-3_2] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul A Development' (wait=1.254s, find=0.000s)
-2026-02-13 21:22:20,308 [ThreadPoolExecutor-3_3] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul B Development' (wait=1.253s, find=0.000s)
-2026-02-13 21:22:20,308 [ThreadPoolExecutor-3_4] Dispatcher -> 'developer-1' (role=developer) fuer 'Modul C Development' (wait=1.254s, find=0.000s)
-2026-02-13 21:22:21,080 [MainThread]   Task 'Modul A Development' done (completed)
-2026-02-13 21:22:21,080 [MainThread]   Task 'Modul B Development' done (completed)
-2026-02-13 21:22:21,081 [MainThread]   Task 'Modul C Development' done (completed)
-2026-02-13 21:22:21,111 [ThreadPoolExecutor-3_5] Dispatcher -> 'ops-0' (role=ops) fuer 'Integration' (wait=2.056s, find=0.000s)
-2026-02-13 21:22:21,797 [MainThread]   Task 'Integration' done (completed)
-2026-02-13 21:22:21,813 [ThreadPoolExecutor-3_6] Dispatcher -> 'ops-0' (role=ops) fuer 'System Testing' (wait=2.757s, find=0.000s)
-2026-02-13 21:22:22,364 [MainThread]   Task 'System Testing' done (completed)
-2026-02-13 21:22:22,364 [ThreadPoolExecutor-3_7] Dispatcher -> 'ops-0' (role=ops) fuer 'Deployment' (wait=3.309s, find=0.000s)
-2026-02-13 21:22:22,682 [MainThread]   Task 'Deployment' done (completed)
-2026-02-13 21:22:22,682 [MainThread] 
+2026-02-14 14:48:48,531 [ThreadPoolExecutor-3_0] Dispatcher -> 'analyst-0' (role=analyst) fuer 'Requirements Analysis' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:48,935 [MainThread]   Task 'Requirements Analysis' done (completed)
+2026-02-14 14:48:48,982 [ThreadPoolExecutor-3_1] Dispatcher -> 'analyst-0' (role=analyst) fuer 'System Design' (wait=0.451s, find=0.000s)
+2026-02-14 14:48:49,617 [MainThread]   Task 'System Design' done (completed)
+2026-02-14 14:48:49,633 [ThreadPoolExecutor-3_2] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul A Development' (wait=1.102s, find=0.000s)
+2026-02-14 14:48:49,634 [ThreadPoolExecutor-3_3] Dispatcher -> 'developer-1' (role=developer) fuer 'Modul B Development' (wait=1.101s, find=0.000s)
+2026-02-14 14:48:49,634 [ThreadPoolExecutor-3_4] Dispatcher -> 'developer-2' (role=developer) fuer 'Modul C Development' (wait=1.101s, find=0.000s)
+2026-02-14 14:48:50,298 [MainThread]   Task 'Modul A Development' done (completed)
+2026-02-14 14:48:50,298 [MainThread]   Task 'Modul B Development' done (completed)
+2026-02-14 14:48:50,418 [MainThread]   Task 'Modul C Development' done (completed)
+2026-02-14 14:48:50,436 [ThreadPoolExecutor-3_5] Dispatcher -> 'ops-0' (role=ops) fuer 'Integration' (wait=1.903s, find=0.000s)
+2026-02-14 14:48:51,060 [MainThread]   Task 'Integration' done (completed)
+2026-02-14 14:48:51,088 [ThreadPoolExecutor-3_6] Dispatcher -> 'ops-0' (role=ops) fuer 'System Testing' (wait=2.554s, find=0.000s)
+2026-02-14 14:48:51,629 [MainThread]   Task 'System Testing' done (completed)
+2026-02-14 14:48:51,640 [ThreadPoolExecutor-3_7] Dispatcher -> 'ops-0' (role=ops) fuer 'Deployment' (wait=3.106s, find=0.000s)
+2026-02-14 14:48:51,933 [MainThread]   Task 'Deployment' done (completed)
+2026-02-14 14:48:51,933 [MainThread] 
 ============================================================
-2026-02-13 21:22:22,682 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Rollenbasiert)
-2026-02-13 21:22:22,682 [MainThread] ============================================================
-2026-02-13 21:22:22,683 [MainThread]   Gesamtlatenz:              3.630s
-2026-02-13 21:22:22,683 [MainThread]   Aufgaben gesamt:           8
-2026-02-13 21:22:22,683 [MainThread]   Aufgaben abgeschlossen:    8
-2026-02-13 21:22:22,683 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:22,683 [MainThread]   Nachrichten gesamt:        16
-2026-02-13 21:22:22,684 [MainThread]   Delegations-Overhead:      12.484s
-2026-02-13 21:22:22,684 [MainThread]   Bottleneck-Events:         249
-2026-02-13 21:22:22,684 [MainThread]   Agenten eingesetzt:        7
-2026-02-13 21:22:22,684 [MainThread] 
+2026-02-14 14:48:51,933 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Rollenbasiert)
+2026-02-14 14:48:51,933 [MainThread] ============================================================
+2026-02-14 14:48:51,934 [MainThread]   Gesamtlatenz:              3.403s
+2026-02-14 14:48:51,934 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 14:48:51,934 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 14:48:51,934 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:48:51,934 [MainThread]   Nachrichten gesamt:        16
+2026-02-14 14:48:51,934 [MainThread]   Delegations-Overhead:      11.318s
+2026-02-14 14:48:51,934 [MainThread]   Bottleneck-Events:         226
+2026-02-14 14:48:51,935 [MainThread]   Agenten eingesetzt:        7
+2026-02-14 14:48:51,935 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:22,684 [MainThread]     analyst-0: 33.0%
-2026-02-13 21:22:22,684 [MainThread]     analyst-1: 0.0%
-2026-02-13 21:22:22,685 [MainThread]     developer-0: 38.2%
-2026-02-13 21:22:22,685 [MainThread]     developer-1: 19.6%
-2026-02-13 21:22:22,685 [MainThread]     developer-2: 0.0%
-2026-02-13 21:22:22,685 [MainThread]     ops-0: 42.8%
-2026-02-13 21:22:22,685 [MainThread]     ops-1: 0.0%
-2026-02-13 21:22:22,685 [MainThread] 
-  Durchschnittl. Auslastung:  19.1%
-2026-02-13 21:22:22,686 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:22,686 [MainThread]   Durchsatz:                  2.20 Aufgaben/s
-2026-02-13 21:22:22,686 [MainThread] ============================================================
+2026-02-14 14:48:51,935 [MainThread]     analyst-0: 30.5%
+2026-02-14 14:48:51,935 [MainThread]     analyst-1: 0.0%
+2026-02-14 14:48:51,935 [MainThread]     developer-0: 19.5%
+2026-02-14 14:48:51,935 [MainThread]     developer-1: 14.8%
+2026-02-14 14:48:51,935 [MainThread]     developer-2: 23.0%
+2026-02-14 14:48:51,936 [MainThread]     ops-0: 42.8%
+2026-02-14 14:48:51,936 [MainThread]     ops-1: 0.0%
+2026-02-14 14:48:51,936 [MainThread] 
+  Durchschnittl. Auslastung:  18.7%
+2026-02-14 14:48:51,936 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:48:51,936 [MainThread]   Durchsatz:                  2.35 Aufgaben/s
+2026-02-14 14:48:51,936 [MainThread] ============================================================
 
-2026-02-13 21:22:22,686 [MainThread] 
+2026-02-14 14:48:51,936 [MainThread] 
 >>> Durchlauf 5/5 fuer Aufgabenklasse A
-2026-02-13 21:22:22,686 [MainThread] 
+2026-02-14 14:48:51,937 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 8 Aufgaben
 ============================================================
-2026-02-13 21:22:22,687 [ThreadPoolExecutor-4_0] Dispatcher -> 'analyst-0' (role=analyst) fuer 'Requirements Analysis' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:23,194 [MainThread]   Task 'Requirements Analysis' done (completed)
-2026-02-13 21:22:23,239 [ThreadPoolExecutor-4_1] Dispatcher -> 'analyst-0' (role=analyst) fuer 'System Design' (wait=0.551s, find=0.000s)
-2026-02-13 21:22:23,930 [MainThread]   Task 'System Design' done (completed)
-2026-02-13 21:22:23,942 [ThreadPoolExecutor-4_2] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul A Development' (wait=1.253s, find=0.000s)
-2026-02-13 21:22:23,942 [ThreadPoolExecutor-4_3] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul B Development' (wait=1.253s, find=0.000s)
-2026-02-13 21:22:23,943 [ThreadPoolExecutor-4_4] Dispatcher -> 'developer-1' (role=developer) fuer 'Modul C Development' (wait=1.253s, find=0.000s)
-2026-02-13 21:22:24,517 [MainThread]   Task 'Modul A Development' done (completed)
-2026-02-13 21:22:24,614 [MainThread]   Task 'Modul B Development' done (completed)
-2026-02-13 21:22:24,793 [MainThread]   Task 'Modul C Development' done (completed)
-2026-02-13 21:22:24,795 [ThreadPoolExecutor-4_5] Dispatcher -> 'ops-0' (role=ops) fuer 'Integration' (wait=2.105s, find=0.000s)
-2026-02-13 21:22:25,378 [MainThread]   Task 'Integration' done (completed)
-2026-02-13 21:22:25,397 [ThreadPoolExecutor-4_6] Dispatcher -> 'ops-0' (role=ops) fuer 'System Testing' (wait=2.707s, find=0.000s)
-2026-02-13 21:22:25,857 [MainThread]   Task 'System Testing' done (completed)
-2026-02-13 21:22:25,899 [ThreadPoolExecutor-4_7] Dispatcher -> 'ops-0' (role=ops) fuer 'Deployment' (wait=3.209s, find=0.000s)
-2026-02-13 21:22:26,205 [MainThread]   Task 'Deployment' done (completed)
-2026-02-13 21:22:26,205 [MainThread] 
+2026-02-14 14:48:51,937 [ThreadPoolExecutor-4_0] Dispatcher -> 'analyst-0' (role=analyst) fuer 'Requirements Analysis' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:52,496 [MainThread]   Task 'Requirements Analysis' done (completed)
+2026-02-14 14:48:52,539 [ThreadPoolExecutor-4_1] Dispatcher -> 'analyst-0' (role=analyst) fuer 'System Design' (wait=0.601s, find=0.000s)
+2026-02-14 14:48:53,142 [MainThread]   Task 'System Design' done (completed)
+2026-02-14 14:48:53,191 [ThreadPoolExecutor-4_4] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul C Development' (wait=1.252s, find=0.000s)
+2026-02-14 14:48:53,191 [ThreadPoolExecutor-4_2] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul A Development' (wait=1.253s, find=0.000s)
+2026-02-14 14:48:53,191 [ThreadPoolExecutor-4_3] Dispatcher -> 'developer-0' (role=developer) fuer 'Modul B Development' (wait=1.252s, find=0.000s)
+2026-02-14 14:48:53,749 [MainThread]   Task 'Modul A Development' done (completed)
+2026-02-14 14:48:53,749 [MainThread]   Task 'Modul B Development' done (completed)
+2026-02-14 14:48:53,931 [MainThread]   Task 'Modul C Development' done (completed)
+2026-02-14 14:48:53,943 [ThreadPoolExecutor-4_5] Dispatcher -> 'ops-0' (role=ops) fuer 'Integration' (wait=2.003s, find=0.000s)
+2026-02-14 14:48:54,619 [MainThread]   Task 'Integration' done (completed)
+2026-02-14 14:48:54,644 [ThreadPoolExecutor-4_6] Dispatcher -> 'ops-0' (role=ops) fuer 'System Testing' (wait=2.705s, find=0.000s)
+2026-02-14 14:48:55,045 [MainThread]   Task 'System Testing' done (completed)
+2026-02-14 14:48:55,046 [ThreadPoolExecutor-4_7] Dispatcher -> 'ops-0' (role=ops) fuer 'Deployment' (wait=3.106s, find=0.000s)
+2026-02-14 14:48:55,354 [MainThread]   Task 'Deployment' done (completed)
+2026-02-14 14:48:55,355 [MainThread] 
 ============================================================
-2026-02-13 21:22:26,206 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Rollenbasiert)
-2026-02-13 21:22:26,206 [MainThread] ============================================================
-2026-02-13 21:22:26,206 [MainThread]   Gesamtlatenz:              3.519s
-2026-02-13 21:22:26,206 [MainThread]   Aufgaben gesamt:           8
-2026-02-13 21:22:26,206 [MainThread]   Aufgaben abgeschlossen:    8
-2026-02-13 21:22:26,207 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:26,207 [MainThread]   Nachrichten gesamt:        16
-2026-02-13 21:22:26,207 [MainThread]   Delegations-Overhead:      12.332s
-2026-02-13 21:22:26,207 [MainThread]   Bottleneck-Events:         246
-2026-02-13 21:22:26,207 [MainThread]   Agenten eingesetzt:        7
-2026-02-13 21:22:26,207 [MainThread] 
+2026-02-14 14:48:55,355 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Rollenbasiert)
+2026-02-14 14:48:55,355 [MainThread] ============================================================
+2026-02-14 14:48:55,355 [MainThread]   Gesamtlatenz:              3.418s
+2026-02-14 14:48:55,355 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 14:48:55,355 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 14:48:55,356 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:48:55,356 [MainThread]   Nachrichten gesamt:        16
+2026-02-14 14:48:55,356 [MainThread]   Delegations-Overhead:      12.173s
+2026-02-14 14:48:55,356 [MainThread]   Bottleneck-Events:         243
+2026-02-14 14:48:55,356 [MainThread]   Agenten eingesetzt:        7
+2026-02-14 14:48:55,357 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:26,208 [MainThread]     analyst-0: 34.0%
-2026-02-13 21:22:26,208 [MainThread]     analyst-1: 0.0%
-2026-02-13 21:22:26,208 [MainThread]     developer-0: 35.4%
-2026-02-13 21:22:26,208 [MainThread]     developer-1: 24.1%
-2026-02-13 21:22:26,208 [MainThread]     developer-2: 0.0%
-2026-02-13 21:22:26,208 [MainThread]     ops-0: 38.3%
-2026-02-13 21:22:26,209 [MainThread]     ops-1: 0.0%
-2026-02-13 21:22:26,209 [MainThread] 
-  Durchschnittl. Auslastung:  18.8%
-2026-02-13 21:22:26,209 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:26,209 [MainThread]   Durchsatz:                  2.27 Aufgaben/s
-2026-02-13 21:22:26,210 [MainThread] ============================================================
+2026-02-14 14:48:55,357 [MainThread]     analyst-0: 34.0%
+2026-02-14 14:48:55,357 [MainThread]     analyst-1: 0.0%
+2026-02-14 14:48:55,357 [MainThread]     developer-0: 52.3%
+2026-02-14 14:48:55,357 [MainThread]     developer-1: 0.0%
+2026-02-14 14:48:55,358 [MainThread]     developer-2: 0.0%
+2026-02-14 14:48:55,358 [MainThread]     ops-0: 40.5%
+2026-02-14 14:48:55,358 [MainThread]     ops-1: 0.0%
+2026-02-14 14:48:55,358 [MainThread] 
+  Durchschnittl. Auslastung:  18.1%
+2026-02-14 14:48:55,358 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:48:55,358 [MainThread]   Durchsatz:                  2.34 Aufgaben/s
+2026-02-14 14:48:55,359 [MainThread] ============================================================
 
-2026-02-13 21:22:26,210 [MainThread] 
+2026-02-14 14:48:55,359 [MainThread] 
 ************************************************************
-2026-02-13 21:22:26,210 [MainThread]   DURCHSCHNITT Aufgabenklasse A (5 Durchlaeufe)
-2026-02-13 21:22:26,210 [MainThread]   Avg Latenz:      3.546s
-2026-02-13 21:22:26,210 [MainThread]   Avg Erfolgsrate: 100.0%
-2026-02-13 21:22:26,210 [MainThread]   Avg Nachrichten: 16
-2026-02-13 21:22:26,211 [MainThread] ************************************************************
+2026-02-14 14:48:55,359 [MainThread]   DURCHSCHNITT Aufgabenklasse A (5 Durchlaeufe)
+2026-02-14 14:48:55,359 [MainThread]   Avg Latenz:      3.483s
+2026-02-14 14:48:55,359 [MainThread]   Avg Erfolgsrate: 100.0%
+2026-02-14 14:48:55,359 [MainThread]   Avg Nachrichten: 16
+2026-02-14 14:48:55,360 [MainThread] ************************************************************
 
-2026-02-13 21:22:26,211 [MainThread] 
+2026-02-14 14:48:55,360 [MainThread] 
 >>> Durchlauf 1/5 fuer Aufgabenklasse B
-2026-02-13 21:22:26,211 [MainThread] 
+2026-02-14 14:48:55,360 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 8 Aufgaben
 ============================================================
-2026-02-13 21:22:26,213 [ThreadPoolExecutor-5_0] Dispatcher -> 'security-expert' (role=security) fuer 'Security Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:26,214 [ThreadPoolExecutor-5_1] Dispatcher -> 'performance-expert' (role=performance) fuer 'Performance Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:26,215 [ThreadPoolExecutor-5_2] Dispatcher -> 'usability-expert' (role=usability) fuer 'Usability Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:26,215 [ThreadPoolExecutor-5_3] Dispatcher -> 'quality-expert' (role=quality) fuer 'Code Quality Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:26,216 [ThreadPoolExecutor-5_4] Dispatcher -> 'architecture-expert' (role=architecture) fuer 'Architecture Compliance' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:26,216 [ThreadPoolExecutor-5_5] Dispatcher -> 'performance-expert' (role=performance) fuer 'Scalability Assessment' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:26,911 [MainThread]   Task 'Security Review' done (completed)
-2026-02-13 21:22:26,911 [MainThread]   Task 'Performance Review' done (completed)
-2026-02-13 21:22:26,911 [MainThread]   Task 'Usability Review' done (completed)
-2026-02-13 21:22:26,912 [MainThread]   Task 'Code Quality Review' done (completed)
-2026-02-13 21:22:26,983 [MainThread]   Task 'Architecture Compliance' done (completed)
-2026-02-13 21:22:26,983 [MainThread]   Task 'Scalability Assessment' done (completed)
-2026-02-13 21:22:27,020 [ThreadPoolExecutor-5_6] Dispatcher -> 'security-expert' (role=security) fuer 'Review Consolidation' (wait=0.802s, find=0.000s)
-2026-02-13 21:22:27,387 [MainThread]   Task 'Review Consolidation' done (completed)
-2026-02-13 21:22:27,422 [ThreadPoolExecutor-5_7] Dispatcher -> 'security-expert' (role=security) fuer 'Final Recommendation' (wait=1.203s, find=0.000s)
-2026-02-13 21:22:27,700 [MainThread]   Task 'Final Recommendation' done (completed)
-2026-02-13 21:22:27,700 [MainThread] 
+2026-02-14 14:48:55,361 [ThreadPoolExecutor-5_0] Dispatcher -> 'security-expert' (role=security) fuer 'Security Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:55,362 [ThreadPoolExecutor-5_1] Dispatcher -> 'performance-expert' (role=performance) fuer 'Performance Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:55,362 [ThreadPoolExecutor-5_2] Dispatcher -> 'usability-expert' (role=usability) fuer 'Usability Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:55,363 [ThreadPoolExecutor-5_3] Dispatcher -> 'quality-expert' (role=quality) fuer 'Code Quality Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:55,364 [ThreadPoolExecutor-5_4] Dispatcher -> 'architecture-expert' (role=architecture) fuer 'Architecture Compliance' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:55,365 [ThreadPoolExecutor-5_5] Dispatcher -> 'performance-expert' (role=performance) fuer 'Scalability Assessment' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:56,065 [MainThread]   Task 'Security Review' done (completed)
+2026-02-14 14:48:56,065 [MainThread]   Task 'Performance Review' done (completed)
+2026-02-14 14:48:56,066 [MainThread]   Task 'Usability Review' done (completed)
+2026-02-14 14:48:56,066 [MainThread]   Task 'Code Quality Review' done (completed)
+2026-02-14 14:48:56,066 [MainThread]   Task 'Architecture Compliance' done (completed)
+2026-02-14 14:48:56,073 [MainThread]   Task 'Scalability Assessment' done (completed)
+2026-02-14 14:48:56,117 [ThreadPoolExecutor-5_6] Dispatcher -> 'security-expert' (role=security) fuer 'Review Consolidation' (wait=0.752s, find=0.000s)
+2026-02-14 14:48:56,489 [MainThread]   Task 'Review Consolidation' done (completed)
+2026-02-14 14:48:56,518 [ThreadPoolExecutor-5_7] Dispatcher -> 'security-expert' (role=security) fuer 'Final Recommendation' (wait=1.152s, find=0.000s)
+2026-02-14 14:48:56,866 [ThreadPoolExecutor-5_7] Task B8 failed: Agent security-expert failed on task B8
+2026-02-14 14:48:56,867 [MainThread]   Task 'Final Recommendation' done (failed)
+2026-02-14 14:48:56,867 [MainThread] 
 ============================================================
-2026-02-13 21:22:27,700 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Rollenbasiert)
-2026-02-13 21:22:27,700 [MainThread] ============================================================
-2026-02-13 21:22:27,701 [MainThread]   Gesamtlatenz:              1.489s
-2026-02-13 21:22:27,701 [MainThread]   Aufgaben gesamt:           8
-2026-02-13 21:22:27,701 [MainThread]   Aufgaben abgeschlossen:    8
-2026-02-13 21:22:27,701 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:27,701 [MainThread]   Nachrichten gesamt:        16
-2026-02-13 21:22:27,702 [MainThread]   Delegations-Overhead:      2.006s
-2026-02-13 21:22:27,702 [MainThread]   Bottleneck-Events:         40
-2026-02-13 21:22:27,702 [MainThread]   Agenten eingesetzt:        6
-2026-02-13 21:22:27,702 [MainThread] 
+2026-02-14 14:48:56,867 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Rollenbasiert)
+2026-02-14 14:48:56,867 [MainThread] ============================================================
+2026-02-14 14:48:56,867 [MainThread]   Gesamtlatenz:              1.507s
+2026-02-14 14:48:56,868 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 14:48:56,868 [MainThread]   Aufgaben abgeschlossen:    7
+2026-02-14 14:48:56,868 [MainThread]   Aufgaben fehlgeschlagen:   1
+2026-02-14 14:48:56,868 [MainThread]   Nachrichten gesamt:        16
+2026-02-14 14:48:56,868 [MainThread]   Delegations-Overhead:      1.904s
+2026-02-14 14:48:56,868 [MainThread]   Bottleneck-Events:         38
+2026-02-14 14:48:56,869 [MainThread]   Agenten eingesetzt:        6
+2026-02-14 14:48:56,869 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:27,702 [MainThread]     security-expert: 90.1%
-2026-02-13 21:22:27,703 [MainThread]     performance-expert: 73.1%
-2026-02-13 21:22:27,703 [MainThread]     usability-expert: 30.7%
-2026-02-13 21:22:27,703 [MainThread]     quality-expert: 44.0%
-2026-02-13 21:22:27,703 [MainThread]     architecture-expert: 51.4%
-2026-02-13 21:22:27,704 [MainThread]     generalist: 0.0%
-2026-02-13 21:22:27,704 [MainThread] 
-  Durchschnittl. Auslastung:  48.2%
-2026-02-13 21:22:27,704 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:27,704 [MainThread]   Durchsatz:                  5.37 Aufgaben/s
-2026-02-13 21:22:27,704 [MainThread] ============================================================
+2026-02-14 14:48:56,869 [MainThread]     security-expert: 71.2%
+2026-02-14 14:48:56,869 [MainThread]     performance-expert: 92.3%
+2026-02-14 14:48:56,869 [MainThread]     usability-expert: 28.4%
+2026-02-14 14:48:56,869 [MainThread]     quality-expert: 46.5%
+2026-02-14 14:48:56,870 [MainThread]     architecture-expert: 38.1%
+2026-02-14 14:48:56,870 [MainThread]     generalist: 0.0%
+2026-02-14 14:48:56,870 [MainThread] 
+  Durchschnittl. Auslastung:  46.1%
+2026-02-14 14:48:56,870 [MainThread]   Erfolgsrate:                87.5%
+2026-02-14 14:48:56,870 [MainThread]   Durchsatz:                  4.65 Aufgaben/s
+2026-02-14 14:48:56,871 [MainThread] ============================================================
 
-2026-02-13 21:22:27,705 [MainThread] 
+2026-02-14 14:48:56,871 [MainThread] 
 >>> Durchlauf 2/5 fuer Aufgabenklasse B
-2026-02-13 21:22:27,705 [MainThread] 
+2026-02-14 14:48:56,871 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 8 Aufgaben
 ============================================================
-2026-02-13 21:22:27,706 [ThreadPoolExecutor-6_0] Dispatcher -> 'security-expert' (role=security) fuer 'Security Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:27,706 [ThreadPoolExecutor-6_1] Dispatcher -> 'performance-expert' (role=performance) fuer 'Performance Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:27,707 [ThreadPoolExecutor-6_2] Dispatcher -> 'usability-expert' (role=usability) fuer 'Usability Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:27,708 [ThreadPoolExecutor-6_3] Dispatcher -> 'quality-expert' (role=quality) fuer 'Code Quality Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:27,709 [ThreadPoolExecutor-6_4] Dispatcher -> 'architecture-expert' (role=architecture) fuer 'Architecture Compliance' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:27,709 [ThreadPoolExecutor-6_5] Dispatcher -> 'performance-expert' (role=performance) fuer 'Scalability Assessment' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:28,327 [MainThread]   Task 'Security Review' done (completed)
-2026-02-13 21:22:28,331 [MainThread]   Task 'Performance Review' done (completed)
-2026-02-13 21:22:28,332 [MainThread]   Task 'Usability Review' done (completed)
-2026-02-13 21:22:28,332 [MainThread]   Task 'Code Quality Review' done (completed)
-2026-02-13 21:22:28,537 [MainThread]   Task 'Architecture Compliance' done (completed)
-2026-02-13 21:22:28,537 [MainThread]   Task 'Scalability Assessment' done (completed)
-2026-02-13 21:22:28,563 [ThreadPoolExecutor-6_6] Dispatcher -> 'security-expert' (role=security) fuer 'Review Consolidation' (wait=0.853s, find=0.000s)
-2026-02-13 21:22:28,950 [MainThread]   Task 'Review Consolidation' done (completed)
-2026-02-13 21:22:28,964 [ThreadPoolExecutor-6_7] Dispatcher -> 'security-expert' (role=security) fuer 'Final Recommendation' (wait=1.253s, find=0.000s)
-2026-02-13 21:22:29,225 [MainThread]   Task 'Final Recommendation' done (completed)
-2026-02-13 21:22:29,226 [MainThread] 
+2026-02-14 14:48:56,872 [ThreadPoolExecutor-6_0] Dispatcher -> 'security-expert' (role=security) fuer 'Security Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:56,872 [ThreadPoolExecutor-6_1] Dispatcher -> 'performance-expert' (role=performance) fuer 'Performance Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:56,873 [ThreadPoolExecutor-6_2] Dispatcher -> 'usability-expert' (role=usability) fuer 'Usability Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:56,873 [ThreadPoolExecutor-6_3] Dispatcher -> 'quality-expert' (role=quality) fuer 'Code Quality Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:56,874 [ThreadPoolExecutor-6_4] Dispatcher -> 'architecture-expert' (role=architecture) fuer 'Architecture Compliance' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:56,874 [ThreadPoolExecutor-6_5] Dispatcher -> 'performance-expert' (role=performance) fuer 'Scalability Assessment' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:57,548 [MainThread]   Task 'Security Review' done (completed)
+2026-02-14 14:48:57,550 [MainThread]   Task 'Performance Review' done (completed)
+2026-02-14 14:48:57,550 [MainThread]   Task 'Usability Review' done (completed)
+2026-02-14 14:48:57,551 [MainThread]   Task 'Code Quality Review' done (completed)
+2026-02-14 14:48:57,551 [MainThread]   Task 'Architecture Compliance' done (completed)
+2026-02-14 14:48:57,551 [MainThread]   Task 'Scalability Assessment' done (completed)
+2026-02-14 14:48:57,578 [ThreadPoolExecutor-6_6] Dispatcher -> 'security-expert' (role=security) fuer 'Review Consolidation' (wait=0.701s, find=0.000s)
+2026-02-14 14:48:58,036 [MainThread]   Task 'Review Consolidation' done (completed)
+2026-02-14 14:48:58,080 [ThreadPoolExecutor-6_7] Dispatcher -> 'security-expert' (role=security) fuer 'Final Recommendation' (wait=1.203s, find=0.000s)
+2026-02-14 14:48:58,405 [MainThread]   Task 'Final Recommendation' done (completed)
+2026-02-14 14:48:58,406 [MainThread] 
 ============================================================
-2026-02-13 21:22:29,226 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Rollenbasiert)
-2026-02-13 21:22:29,226 [MainThread] ============================================================
-2026-02-13 21:22:29,226 [MainThread]   Gesamtlatenz:              1.521s
-2026-02-13 21:22:29,227 [MainThread]   Aufgaben gesamt:           8
-2026-02-13 21:22:29,227 [MainThread]   Aufgaben abgeschlossen:    8
-2026-02-13 21:22:29,227 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:29,227 [MainThread]   Nachrichten gesamt:        16
-2026-02-13 21:22:29,227 [MainThread]   Delegations-Overhead:      2.106s
-2026-02-13 21:22:29,227 [MainThread]   Bottleneck-Events:         42
-2026-02-13 21:22:29,228 [MainThread]   Agenten eingesetzt:        6
-2026-02-13 21:22:29,228 [MainThread] 
+2026-02-14 14:48:58,406 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Rollenbasiert)
+2026-02-14 14:48:58,406 [MainThread] ============================================================
+2026-02-14 14:48:58,406 [MainThread]   Gesamtlatenz:              1.535s
+2026-02-14 14:48:58,406 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 14:48:58,407 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 14:48:58,407 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:48:58,407 [MainThread]   Nachrichten gesamt:        16
+2026-02-14 14:48:58,407 [MainThread]   Delegations-Overhead:      1.905s
+2026-02-14 14:48:58,407 [MainThread]   Bottleneck-Events:         38
+2026-02-14 14:48:58,407 [MainThread]   Agenten eingesetzt:        6
+2026-02-14 14:48:58,407 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:29,228 [MainThread]     security-expert: 83.4%
-2026-02-13 21:22:29,228 [MainThread]     performance-expert: 76.9%
-2026-02-13 21:22:29,228 [MainThread]     usability-expert: 30.5%
-2026-02-13 21:22:29,228 [MainThread]     quality-expert: 37.3%
-2026-02-13 21:22:29,229 [MainThread]     architecture-expert: 54.3%
-2026-02-13 21:22:29,229 [MainThread]     generalist: 0.0%
-2026-02-13 21:22:29,229 [MainThread] 
-  Durchschnittl. Auslastung:  47.1%
-2026-02-13 21:22:29,229 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:29,229 [MainThread]   Durchsatz:                  5.26 Aufgaben/s
-2026-02-13 21:22:29,230 [MainThread] ============================================================
+2026-02-14 14:48:58,408 [MainThread]     security-expert: 95.0%
+2026-02-14 14:48:58,408 [MainThread]     performance-expert: 81.9%
+2026-02-14 14:48:58,408 [MainThread]     usability-expert: 36.3%
+2026-02-14 14:48:58,408 [MainThread]     quality-expert: 41.7%
+2026-02-14 14:48:58,408 [MainThread]     architecture-expert: 37.9%
+2026-02-14 14:48:58,409 [MainThread]     generalist: 0.0%
+2026-02-14 14:48:58,409 [MainThread] 
+  Durchschnittl. Auslastung:  48.8%
+2026-02-14 14:48:58,409 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:48:58,409 [MainThread]   Durchsatz:                  5.21 Aufgaben/s
+2026-02-14 14:48:58,409 [MainThread] ============================================================
 
-2026-02-13 21:22:29,230 [MainThread] 
+2026-02-14 14:48:58,409 [MainThread] 
 >>> Durchlauf 3/5 fuer Aufgabenklasse B
-2026-02-13 21:22:29,230 [MainThread] 
+2026-02-14 14:48:58,410 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 8 Aufgaben
 ============================================================
-2026-02-13 21:22:29,231 [ThreadPoolExecutor-7_0] Dispatcher -> 'security-expert' (role=security) fuer 'Security Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:29,231 [ThreadPoolExecutor-7_1] Dispatcher -> 'performance-expert' (role=performance) fuer 'Performance Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:29,232 [ThreadPoolExecutor-7_2] Dispatcher -> 'usability-expert' (role=usability) fuer 'Usability Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:29,233 [ThreadPoolExecutor-7_3] Dispatcher -> 'quality-expert' (role=quality) fuer 'Code Quality Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:29,234 [ThreadPoolExecutor-7_4] Dispatcher -> 'architecture-expert' (role=architecture) fuer 'Architecture Compliance' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:29,235 [ThreadPoolExecutor-7_5] Dispatcher -> 'performance-expert' (role=performance) fuer 'Scalability Assessment' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:30,020 [MainThread]   Task 'Security Review' done (completed)
-2026-02-13 21:22:30,020 [MainThread]   Task 'Performance Review' done (completed)
-2026-02-13 21:22:30,020 [MainThread]   Task 'Usability Review' done (completed)
-2026-02-13 21:22:30,021 [MainThread]   Task 'Code Quality Review' done (completed)
-2026-02-13 21:22:30,021 [MainThread]   Task 'Architecture Compliance' done (completed)
-2026-02-13 21:22:30,021 [MainThread]   Task 'Scalability Assessment' done (completed)
-2026-02-13 21:22:30,038 [ThreadPoolExecutor-7_6] Dispatcher -> 'security-expert' (role=security) fuer 'Review Consolidation' (wait=0.802s, find=0.000s)
-2026-02-13 21:22:30,375 [MainThread]   Task 'Review Consolidation' done (completed)
-2026-02-13 21:22:30,389 [ThreadPoolExecutor-7_7] Dispatcher -> 'security-expert' (role=security) fuer 'Final Recommendation' (wait=1.153s, find=0.000s)
-2026-02-13 21:22:30,719 [MainThread]   Task 'Final Recommendation' done (completed)
-2026-02-13 21:22:30,720 [MainThread] 
+2026-02-14 14:48:58,410 [ThreadPoolExecutor-7_0] Dispatcher -> 'security-expert' (role=security) fuer 'Security Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:58,411 [ThreadPoolExecutor-7_1] Dispatcher -> 'performance-expert' (role=performance) fuer 'Performance Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:58,412 [ThreadPoolExecutor-7_2] Dispatcher -> 'usability-expert' (role=usability) fuer 'Usability Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:58,412 [ThreadPoolExecutor-7_3] Dispatcher -> 'quality-expert' (role=quality) fuer 'Code Quality Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:58,413 [ThreadPoolExecutor-7_4] Dispatcher -> 'architecture-expert' (role=architecture) fuer 'Architecture Compliance' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:58,413 [ThreadPoolExecutor-7_5] Dispatcher -> 'performance-expert' (role=performance) fuer 'Scalability Assessment' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:59,221 [MainThread]   Task 'Security Review' done (completed)
+2026-02-14 14:48:59,222 [MainThread]   Task 'Performance Review' done (completed)
+2026-02-14 14:48:59,222 [MainThread]   Task 'Usability Review' done (completed)
+2026-02-14 14:48:59,222 [MainThread]   Task 'Code Quality Review' done (completed)
+2026-02-14 14:48:59,222 [MainThread]   Task 'Architecture Compliance' done (completed)
+2026-02-14 14:48:59,222 [MainThread]   Task 'Scalability Assessment' done (completed)
+2026-02-14 14:48:59,266 [ThreadPoolExecutor-7_6] Dispatcher -> 'security-expert' (role=security) fuer 'Review Consolidation' (wait=0.852s, find=0.000s)
+2026-02-14 14:48:59,628 [ThreadPoolExecutor-7_6] Task B7 failed: Agent security-expert failed on task B7
+2026-02-14 14:48:59,629 [MainThread]   Task 'Review Consolidation' done (failed)
+2026-02-14 14:48:59,667 [ThreadPoolExecutor-7_7] Task 'Final Recommendation' skipped: dependency failed
+2026-02-14 14:48:59,667 [MainThread]   Task 'Final Recommendation' done (failed)
+2026-02-14 14:48:59,667 [MainThread] 
 ============================================================
-2026-02-13 21:22:30,720 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Rollenbasiert)
-2026-02-13 21:22:30,720 [MainThread] ============================================================
-2026-02-13 21:22:30,720 [MainThread]   Gesamtlatenz:              1.489s
-2026-02-13 21:22:30,720 [MainThread]   Aufgaben gesamt:           8
-2026-02-13 21:22:30,721 [MainThread]   Aufgaben abgeschlossen:    8
-2026-02-13 21:22:30,721 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:30,721 [MainThread]   Nachrichten gesamt:        16
-2026-02-13 21:22:30,721 [MainThread]   Delegations-Overhead:      1.956s
-2026-02-13 21:22:30,722 [MainThread]   Bottleneck-Events:         39
-2026-02-13 21:22:30,722 [MainThread]   Agenten eingesetzt:        6
-2026-02-13 21:22:30,722 [MainThread] 
+2026-02-14 14:48:59,667 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Rollenbasiert)
+2026-02-14 14:48:59,668 [MainThread] ============================================================
+2026-02-14 14:48:59,668 [MainThread]   Gesamtlatenz:              1.258s
+2026-02-14 14:48:59,668 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 14:48:59,668 [MainThread]   Aufgaben abgeschlossen:    6
+2026-02-14 14:48:59,668 [MainThread]   Aufgaben fehlgeschlagen:   2
+2026-02-14 14:48:59,669 [MainThread]   Nachrichten gesamt:        14
+2026-02-14 14:48:59,669 [MainThread]   Delegations-Overhead:      0.852s
+2026-02-14 14:48:59,669 [MainThread]   Bottleneck-Events:         42
+2026-02-14 14:48:59,669 [MainThread]   Agenten eingesetzt:        6
+2026-02-14 14:48:59,669 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:30,722 [MainThread]     security-expert: 97.6%
-2026-02-13 21:22:30,722 [MainThread]     performance-expert: 80.2%
-2026-02-13 21:22:30,723 [MainThread]     usability-expert: 28.1%
-2026-02-13 21:22:30,723 [MainThread]     quality-expert: 39.3%
-2026-02-13 21:22:30,723 [MainThread]     architecture-expert: 43.6%
-2026-02-13 21:22:30,723 [MainThread]     generalist: 0.0%
-2026-02-13 21:22:30,723 [MainThread] 
-  Durchschnittl. Auslastung:  48.1%
-2026-02-13 21:22:30,724 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:30,724 [MainThread]   Durchsatz:                  5.37 Aufgaben/s
-2026-02-13 21:22:30,724 [MainThread] ============================================================
+2026-02-14 14:48:59,669 [MainThread]     security-expert: 64.4%
+2026-02-14 14:48:59,670 [MainThread]     performance-expert: 87.2%
+2026-02-14 14:48:59,670 [MainThread]     usability-expert: 46.1%
+2026-02-14 14:48:59,670 [MainThread]     quality-expert: 45.0%
+2026-02-14 14:48:59,670 [MainThread]     architecture-expert: 59.4%
+2026-02-14 14:48:59,670 [MainThread]     generalist: 0.0%
+2026-02-14 14:48:59,670 [MainThread] 
+  Durchschnittl. Auslastung:  50.3%
+2026-02-14 14:48:59,671 [MainThread]   Erfolgsrate:                75.0%
+2026-02-14 14:48:59,671 [MainThread]   Durchsatz:                  4.77 Aufgaben/s
+2026-02-14 14:48:59,671 [MainThread] ============================================================
 
-2026-02-13 21:22:30,724 [MainThread] 
+2026-02-14 14:48:59,671 [MainThread] 
 >>> Durchlauf 4/5 fuer Aufgabenklasse B
-2026-02-13 21:22:30,725 [MainThread] 
+2026-02-14 14:48:59,671 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 8 Aufgaben
 ============================================================
-2026-02-13 21:22:30,725 [ThreadPoolExecutor-8_0] Dispatcher -> 'security-expert' (role=security) fuer 'Security Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:30,726 [ThreadPoolExecutor-8_1] Dispatcher -> 'performance-expert' (role=performance) fuer 'Performance Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:30,727 [ThreadPoolExecutor-8_2] Dispatcher -> 'usability-expert' (role=usability) fuer 'Usability Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:30,728 [ThreadPoolExecutor-8_3] Dispatcher -> 'quality-expert' (role=quality) fuer 'Code Quality Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:30,728 [ThreadPoolExecutor-8_4] Dispatcher -> 'architecture-expert' (role=architecture) fuer 'Architecture Compliance' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:30,729 [ThreadPoolExecutor-8_5] Dispatcher -> 'performance-expert' (role=performance) fuer 'Scalability Assessment' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:31,265 [ThreadPoolExecutor-8_1] Task B2 failed: Agent performance-expert failed on task B2
-2026-02-13 21:22:31,376 [MainThread]   Task 'Security Review' done (completed)
-2026-02-13 21:22:31,377 [MainThread]   Task 'Performance Review' done (failed)
-2026-02-13 21:22:31,377 [MainThread]   Task 'Usability Review' done (completed)
-2026-02-13 21:22:31,377 [MainThread]   Task 'Code Quality Review' done (completed)
-2026-02-13 21:22:31,377 [MainThread]   Task 'Architecture Compliance' done (completed)
-2026-02-13 21:22:31,377 [MainThread]   Task 'Scalability Assessment' done (completed)
-2026-02-13 21:22:31,382 [ThreadPoolExecutor-8_6] Task 'Review Consolidation' skipped: dependency failed
-2026-02-13 21:22:31,382 [ThreadPoolExecutor-8_7] Task 'Final Recommendation' skipped: dependency failed
-2026-02-13 21:22:31,382 [MainThread]   Task 'Review Consolidation' done (failed)
-2026-02-13 21:22:31,383 [MainThread]   Task 'Final Recommendation' done (failed)
-2026-02-13 21:22:31,383 [MainThread] 
+2026-02-14 14:48:59,672 [ThreadPoolExecutor-8_0] Dispatcher -> 'security-expert' (role=security) fuer 'Security Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:59,673 [ThreadPoolExecutor-8_1] Dispatcher -> 'performance-expert' (role=performance) fuer 'Performance Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:59,673 [ThreadPoolExecutor-8_2] Dispatcher -> 'usability-expert' (role=usability) fuer 'Usability Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:59,674 [ThreadPoolExecutor-8_3] Dispatcher -> 'quality-expert' (role=quality) fuer 'Code Quality Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:59,674 [ThreadPoolExecutor-8_4] Dispatcher -> 'architecture-expert' (role=architecture) fuer 'Architecture Compliance' (wait=0.000s, find=0.000s)
+2026-02-14 14:48:59,675 [ThreadPoolExecutor-8_5] Dispatcher -> 'performance-expert' (role=performance) fuer 'Scalability Assessment' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:00,479 [MainThread]   Task 'Security Review' done (completed)
+2026-02-14 14:49:00,479 [MainThread]   Task 'Performance Review' done (completed)
+2026-02-14 14:49:00,479 [MainThread]   Task 'Usability Review' done (completed)
+2026-02-14 14:49:00,480 [MainThread]   Task 'Code Quality Review' done (completed)
+2026-02-14 14:49:00,480 [MainThread]   Task 'Architecture Compliance' done (completed)
+2026-02-14 14:49:00,480 [MainThread]   Task 'Scalability Assessment' done (completed)
+2026-02-14 14:49:00,528 [ThreadPoolExecutor-8_6] Dispatcher -> 'security-expert' (role=security) fuer 'Review Consolidation' (wait=0.852s, find=0.000s)
+2026-02-14 14:49:00,901 [MainThread]   Task 'Review Consolidation' done (completed)
+2026-02-14 14:49:00,929 [ThreadPoolExecutor-8_7] Dispatcher -> 'security-expert' (role=security) fuer 'Final Recommendation' (wait=1.253s, find=0.000s)
+2026-02-14 14:49:01,258 [MainThread]   Task 'Final Recommendation' done (completed)
+2026-02-14 14:49:01,258 [MainThread] 
 ============================================================
-2026-02-13 21:22:31,383 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Rollenbasiert)
-2026-02-13 21:22:31,383 [MainThread] ============================================================
-2026-02-13 21:22:31,383 [MainThread]   Gesamtlatenz:              0.658s
-2026-02-13 21:22:31,384 [MainThread]   Aufgaben gesamt:           8
-2026-02-13 21:22:31,384 [MainThread]   Aufgaben abgeschlossen:    5
-2026-02-13 21:22:31,384 [MainThread]   Aufgaben fehlgeschlagen:   3
-2026-02-13 21:22:31,384 [MainThread]   Nachrichten gesamt:        12
-2026-02-13 21:22:31,384 [MainThread]   Delegations-Overhead:      0.000s
-2026-02-13 21:22:31,384 [MainThread]   Bottleneck-Events:         26
-2026-02-13 21:22:31,384 [MainThread]   Agenten eingesetzt:        6
-2026-02-13 21:22:31,385 [MainThread] 
+2026-02-14 14:49:01,259 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Rollenbasiert)
+2026-02-14 14:49:01,259 [MainThread] ============================================================
+2026-02-14 14:49:01,259 [MainThread]   Gesamtlatenz:              1.587s
+2026-02-14 14:49:01,259 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 14:49:01,260 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 14:49:01,260 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:49:01,260 [MainThread]   Nachrichten gesamt:        16
+2026-02-14 14:49:01,260 [MainThread]   Delegations-Overhead:      2.105s
+2026-02-14 14:49:01,261 [MainThread]   Bottleneck-Events:         42
+2026-02-14 14:49:01,261 [MainThread]   Agenten eingesetzt:        6
+2026-02-14 14:49:01,261 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:31,385 [MainThread]     security-expert: 98.6%
-2026-02-13 21:22:31,385 [MainThread]     performance-expert: 95.8%
-2026-02-13 21:22:31,385 [MainThread]     usability-expert: 88.5%
-2026-02-13 21:22:31,385 [MainThread]     quality-expert: 82.5%
-2026-02-13 21:22:31,386 [MainThread]     architecture-expert: 87.1%
-2026-02-13 21:22:31,386 [MainThread]     generalist: 0.0%
-2026-02-13 21:22:31,386 [MainThread] 
-  Durchschnittl. Auslastung:  75.4%
-2026-02-13 21:22:31,386 [MainThread]   Erfolgsrate:                62.5%
-2026-02-13 21:22:31,386 [MainThread]   Durchsatz:                  7.59 Aufgaben/s
-2026-02-13 21:22:31,386 [MainThread] ============================================================
+2026-02-14 14:49:01,261 [MainThread]     security-expert: 95.0%
+2026-02-14 14:49:01,261 [MainThread]     performance-expert: 63.6%
+2026-02-14 14:49:01,262 [MainThread]     usability-expert: 35.9%
+2026-02-14 14:49:01,262 [MainThread]     quality-expert: 38.5%
+2026-02-14 14:49:01,262 [MainThread]     architecture-expert: 44.6%
+2026-02-14 14:49:01,262 [MainThread]     generalist: 0.0%
+2026-02-14 14:49:01,262 [MainThread] 
+  Durchschnittl. Auslastung:  46.3%
+2026-02-14 14:49:01,263 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:49:01,263 [MainThread]   Durchsatz:                  5.04 Aufgaben/s
+2026-02-14 14:49:01,263 [MainThread] ============================================================
 
-2026-02-13 21:22:31,387 [MainThread] 
+2026-02-14 14:49:01,263 [MainThread] 
 >>> Durchlauf 5/5 fuer Aufgabenklasse B
-2026-02-13 21:22:31,387 [MainThread] 
+2026-02-14 14:49:01,263 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 8 Aufgaben
 ============================================================
-2026-02-13 21:22:31,388 [ThreadPoolExecutor-9_0] Dispatcher -> 'security-expert' (role=security) fuer 'Security Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:31,389 [ThreadPoolExecutor-9_1] Dispatcher -> 'performance-expert' (role=performance) fuer 'Performance Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:31,389 [ThreadPoolExecutor-9_2] Dispatcher -> 'usability-expert' (role=usability) fuer 'Usability Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:31,390 [ThreadPoolExecutor-9_3] Dispatcher -> 'quality-expert' (role=quality) fuer 'Code Quality Review' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:31,390 [ThreadPoolExecutor-9_4] Dispatcher -> 'architecture-expert' (role=architecture) fuer 'Architecture Compliance' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:31,391 [ThreadPoolExecutor-9_5] Dispatcher -> 'performance-expert' (role=performance) fuer 'Scalability Assessment' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:32,004 [MainThread]   Task 'Security Review' done (completed)
-2026-02-13 21:22:32,005 [MainThread]   Task 'Performance Review' done (completed)
-2026-02-13 21:22:32,005 [MainThread]   Task 'Usability Review' done (completed)
-2026-02-13 21:22:32,005 [MainThread]   Task 'Code Quality Review' done (completed)
-2026-02-13 21:22:32,116 [MainThread]   Task 'Architecture Compliance' done (completed)
-2026-02-13 21:22:32,116 [MainThread]   Task 'Scalability Assessment' done (completed)
-2026-02-13 21:22:32,144 [ThreadPoolExecutor-9_6] Dispatcher -> 'security-expert' (role=security) fuer 'Review Consolidation' (wait=0.752s, find=0.000s)
-2026-02-13 21:22:32,533 [MainThread]   Task 'Review Consolidation' done (completed)
-2026-02-13 21:22:32,545 [ThreadPoolExecutor-9_7] Dispatcher -> 'security-expert' (role=security) fuer 'Final Recommendation' (wait=1.153s, find=0.000s)
-2026-02-13 21:22:32,817 [MainThread]   Task 'Final Recommendation' done (completed)
-2026-02-13 21:22:32,817 [MainThread] 
+2026-02-14 14:49:01,264 [ThreadPoolExecutor-9_0] Dispatcher -> 'security-expert' (role=security) fuer 'Security Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:01,265 [ThreadPoolExecutor-9_1] Dispatcher -> 'performance-expert' (role=performance) fuer 'Performance Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:01,266 [ThreadPoolExecutor-9_2] Dispatcher -> 'usability-expert' (role=usability) fuer 'Usability Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:01,266 [ThreadPoolExecutor-9_3] Dispatcher -> 'quality-expert' (role=quality) fuer 'Code Quality Review' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:01,267 [ThreadPoolExecutor-9_4] Dispatcher -> 'architecture-expert' (role=architecture) fuer 'Architecture Compliance' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:01,267 [ThreadPoolExecutor-9_5] Dispatcher -> 'performance-expert' (role=performance) fuer 'Scalability Assessment' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:01,895 [MainThread]   Task 'Security Review' done (completed)
+2026-02-14 14:49:01,896 [MainThread]   Task 'Performance Review' done (completed)
+2026-02-14 14:49:01,896 [MainThread]   Task 'Usability Review' done (completed)
+2026-02-14 14:49:01,935 [MainThread]   Task 'Code Quality Review' done (completed)
+2026-02-14 14:49:01,962 [MainThread]   Task 'Architecture Compliance' done (completed)
+2026-02-14 14:49:01,962 [MainThread]   Task 'Scalability Assessment' done (completed)
+2026-02-14 14:49:01,970 [ThreadPoolExecutor-9_6] Dispatcher -> 'security-expert' (role=security) fuer 'Review Consolidation' (wait=0.702s, find=0.000s)
+2026-02-14 14:49:02,384 [MainThread]   Task 'Review Consolidation' done (completed)
+2026-02-14 14:49:02,421 [ThreadPoolExecutor-9_7] Dispatcher -> 'security-expert' (role=security) fuer 'Final Recommendation' (wait=1.152s, find=0.000s)
+2026-02-14 14:49:02,696 [MainThread]   Task 'Final Recommendation' done (completed)
+2026-02-14 14:49:02,697 [MainThread] 
 ============================================================
-2026-02-13 21:22:32,817 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Rollenbasiert)
-2026-02-13 21:22:32,818 [MainThread] ============================================================
-2026-02-13 21:22:32,818 [MainThread]   Gesamtlatenz:              1.430s
-2026-02-13 21:22:32,818 [MainThread]   Aufgaben gesamt:           8
-2026-02-13 21:22:32,818 [MainThread]   Aufgaben abgeschlossen:    8
-2026-02-13 21:22:32,818 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:32,818 [MainThread]   Nachrichten gesamt:        16
-2026-02-13 21:22:32,819 [MainThread]   Delegations-Overhead:      1.906s
-2026-02-13 21:22:32,819 [MainThread]   Bottleneck-Events:         38
-2026-02-13 21:22:32,819 [MainThread]   Agenten eingesetzt:        6
-2026-02-13 21:22:32,819 [MainThread] 
+2026-02-14 14:49:02,697 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Rollenbasiert)
+2026-02-14 14:49:02,697 [MainThread] ============================================================
+2026-02-14 14:49:02,697 [MainThread]   Gesamtlatenz:              1.433s
+2026-02-14 14:49:02,698 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 14:49:02,698 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 14:49:02,698 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:49:02,698 [MainThread]   Nachrichten gesamt:        16
+2026-02-14 14:49:02,698 [MainThread]   Delegations-Overhead:      1.854s
+2026-02-14 14:49:02,698 [MainThread]   Bottleneck-Events:         37
+2026-02-14 14:49:02,699 [MainThread]   Agenten eingesetzt:        6
+2026-02-14 14:49:02,699 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:32,819 [MainThread]     security-expert: 89.1%
-2026-02-13 21:22:32,819 [MainThread]     performance-expert: 85.6%
-2026-02-13 21:22:32,820 [MainThread]     usability-expert: 34.4%
-2026-02-13 21:22:32,820 [MainThread]     quality-expert: 37.0%
-2026-02-13 21:22:32,820 [MainThread]     architecture-expert: 50.6%
-2026-02-13 21:22:32,820 [MainThread]     generalist: 0.0%
-2026-02-13 21:22:32,820 [MainThread] 
-  Durchschnittl. Auslastung:  49.5%
-2026-02-13 21:22:32,821 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:32,821 [MainThread]   Durchsatz:                  5.59 Aufgaben/s
-2026-02-13 21:22:32,821 [MainThread] ============================================================
+2026-02-14 14:49:02,699 [MainThread]     security-expert: 92.0%
+2026-02-14 14:49:02,699 [MainThread]     performance-expert: 76.3%
+2026-02-14 14:49:02,699 [MainThread]     usability-expert: 38.2%
+2026-02-14 14:49:02,699 [MainThread]     quality-expert: 46.6%
+2026-02-14 14:49:02,700 [MainThread]     architecture-expert: 48.4%
+2026-02-14 14:49:02,700 [MainThread]     generalist: 0.0%
+2026-02-14 14:49:02,700 [MainThread] 
+  Durchschnittl. Auslastung:  50.3%
+2026-02-14 14:49:02,700 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:49:02,701 [MainThread]   Durchsatz:                  5.58 Aufgaben/s
+2026-02-14 14:49:02,701 [MainThread] ============================================================
 
-2026-02-13 21:22:32,821 [MainThread] 
+2026-02-14 14:49:02,701 [MainThread] 
 ************************************************************
-2026-02-13 21:22:32,821 [MainThread]   DURCHSCHNITT Aufgabenklasse B (5 Durchlaeufe)
-2026-02-13 21:22:32,822 [MainThread]   Avg Latenz:      1.318s
-2026-02-13 21:22:32,822 [MainThread]   Avg Erfolgsrate: 92.5%
-2026-02-13 21:22:32,822 [MainThread]   Avg Nachrichten: 15
-2026-02-13 21:22:32,822 [MainThread] ************************************************************
+2026-02-14 14:49:02,701 [MainThread]   DURCHSCHNITT Aufgabenklasse B (5 Durchlaeufe)
+2026-02-14 14:49:02,701 [MainThread]   Avg Latenz:      1.464s
+2026-02-14 14:49:02,702 [MainThread]   Avg Erfolgsrate: 92.5%
+2026-02-14 14:49:02,702 [MainThread]   Avg Nachrichten: 16
+2026-02-14 14:49:02,702 [MainThread] ************************************************************
 
-2026-02-13 21:22:32,822 [MainThread] 
+2026-02-14 14:49:02,702 [MainThread] 
 >>> Durchlauf 1/5 fuer Aufgabenklasse C
-2026-02-13 21:22:32,823 [MainThread] 
+2026-02-14 14:49:02,702 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 10 Aufgaben
 ============================================================
-2026-02-13 21:22:32,823 [ThreadPoolExecutor-10_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 1' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:32,824 [ThreadPoolExecutor-10_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 2' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:32,825 [ThreadPoolExecutor-10_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 3' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:32,826 [ThreadPoolExecutor-10_4] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 5' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:32,826 [ThreadPoolExecutor-10_5] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 6' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:32,827 [ThreadPoolExecutor-10_6] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 7' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:33,129 [ThreadPoolExecutor-10_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 9' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:33,145 [ThreadPoolExecutor-10_6] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 10' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:33,168 [MainThread]   Task 'Workload Unit 1' done (completed)
-2026-02-13 21:22:33,469 [MainThread]   Task 'Workload Unit 2' done (completed)
-2026-02-13 21:22:33,469 [MainThread]   Task 'Workload Unit 3' done (completed)
-2026-02-13 21:22:33,477 [ThreadPoolExecutor-10_3] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 4' (wait=0.652s, find=0.000s)
-2026-02-13 21:22:33,679 [ThreadPoolExecutor-10_7] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 8' (wait=0.852s, find=0.000s)
-2026-02-13 21:22:33,800 [MainThread]   Task 'Workload Unit 4' done (completed)
-2026-02-13 21:22:33,800 [MainThread]   Task 'Workload Unit 5' done (completed)
-2026-02-13 21:22:33,800 [MainThread]   Task 'Workload Unit 6' done (completed)
-2026-02-13 21:22:33,800 [MainThread]   Task 'Workload Unit 7' done (completed)
-2026-02-13 21:22:34,105 [MainThread]   Task 'Workload Unit 8' done (completed)
-2026-02-13 21:22:34,106 [MainThread]   Task 'Workload Unit 9' done (completed)
-2026-02-13 21:22:34,138 [MainThread]   Task 'Workload Unit 10' done (completed)
-2026-02-13 21:22:34,138 [MainThread] 
+2026-02-14 14:49:02,703 [ThreadPoolExecutor-10_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 1' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:02,704 [ThreadPoolExecutor-10_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 2' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:02,705 [ThreadPoolExecutor-10_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 3' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:02,706 [ThreadPoolExecutor-10_4] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 5' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:02,706 [ThreadPoolExecutor-10_5] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 6' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:02,706 [ThreadPoolExecutor-10_6] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 7' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:02,989 [ThreadPoolExecutor-10_4] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 9' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:03,067 [ThreadPoolExecutor-10_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 10' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:03,258 [ThreadPoolExecutor-10_7] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 8' (wait=0.551s, find=0.000s)
+2026-02-14 14:49:03,830 [MainThread]   Task 'Workload Unit 1' done (completed)
+2026-02-14 14:49:03,920 [MainThread]   Task 'Workload Unit 2' done (completed)
+2026-02-14 14:49:03,921 [MainThread]   Task 'Workload Unit 3' done (completed)
+2026-02-14 14:49:03,958 [ThreadPoolExecutor-10_3] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 4' (wait=1.253s, find=0.000s)
+2026-02-14 14:49:04,070 [ThreadPoolExecutor-10_7] Task C8 failed: Agent worker-1 failed on task C8
+2026-02-14 14:49:04,525 [MainThread]   Task 'Workload Unit 4' done (completed)
+2026-02-14 14:49:04,525 [MainThread]   Task 'Workload Unit 5' done (completed)
+2026-02-14 14:49:04,525 [MainThread]   Task 'Workload Unit 6' done (completed)
+2026-02-14 14:49:04,525 [MainThread]   Task 'Workload Unit 7' done (completed)
+2026-02-14 14:49:04,525 [MainThread]   Task 'Workload Unit 8' done (failed)
+2026-02-14 14:49:04,525 [MainThread]   Task 'Workload Unit 9' done (completed)
+2026-02-14 14:49:04,526 [MainThread]   Task 'Workload Unit 10' done (completed)
+2026-02-14 14:49:04,526 [MainThread] 
 ============================================================
-2026-02-13 21:22:34,138 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Rollenbasiert)
-2026-02-13 21:22:34,138 [MainThread] ============================================================
-2026-02-13 21:22:34,139 [MainThread]   Gesamtlatenz:              1.316s
-2026-02-13 21:22:34,139 [MainThread]   Aufgaben gesamt:           10
-2026-02-13 21:22:34,139 [MainThread]   Aufgaben abgeschlossen:    10
-2026-02-13 21:22:34,139 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:34,139 [MainThread]   Nachrichten gesamt:        20
-2026-02-13 21:22:34,140 [MainThread]   Delegations-Overhead:      1.504s
-2026-02-13 21:22:34,140 [MainThread]   Bottleneck-Events:         30
-2026-02-13 21:22:34,140 [MainThread]   Agenten eingesetzt:        4
-2026-02-13 21:22:34,140 [MainThread] 
+2026-02-14 14:49:04,526 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Rollenbasiert)
+2026-02-14 14:49:04,526 [MainThread] ============================================================
+2026-02-14 14:49:04,526 [MainThread]   Gesamtlatenz:              1.823s
+2026-02-14 14:49:04,527 [MainThread]   Aufgaben gesamt:           10
+2026-02-14 14:49:04,527 [MainThread]   Aufgaben abgeschlossen:    9
+2026-02-14 14:49:04,527 [MainThread]   Aufgaben fehlgeschlagen:   1
+2026-02-14 14:49:04,527 [MainThread]   Nachrichten gesamt:        20
+2026-02-14 14:49:04,527 [MainThread]   Delegations-Overhead:      1.804s
+2026-02-14 14:49:04,528 [MainThread]   Bottleneck-Events:         36
+2026-02-14 14:49:04,528 [MainThread]   Agenten eingesetzt:        4
+2026-02-14 14:49:04,528 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:34,140 [MainThread]     worker-0: 99.5%
-2026-02-13 21:22:34,140 [MainThread]     worker-1: 78.3%
-2026-02-13 21:22:34,141 [MainThread]     worker-2: 100.0%
-2026-02-13 21:22:34,141 [MainThread]     worker-3: 99.5%
-2026-02-13 21:22:34,141 [MainThread] 
-  Durchschnittl. Auslastung:  94.3%
-2026-02-13 21:22:34,141 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:34,141 [MainThread]   Durchsatz:                  7.60 Aufgaben/s
-2026-02-13 21:22:34,141 [MainThread] ============================================================
+2026-02-14 14:49:04,528 [MainThread]     worker-0: 100.0%
+2026-02-14 14:49:04,528 [MainThread]     worker-1: 80.3%
+2026-02-14 14:49:04,529 [MainThread]     worker-2: 46.9%
+2026-02-14 14:49:04,529 [MainThread]     worker-3: 79.6%
+2026-02-14 14:49:04,529 [MainThread] 
+  Durchschnittl. Auslastung:  76.7%
+2026-02-14 14:49:04,529 [MainThread]   Erfolgsrate:                90.0%
+2026-02-14 14:49:04,529 [MainThread]   Durchsatz:                  4.94 Aufgaben/s
+2026-02-14 14:49:04,530 [MainThread] ============================================================
 
-2026-02-13 21:22:34,142 [MainThread] 
+2026-02-14 14:49:04,530 [MainThread] 
 >>> Durchlauf 2/5 fuer Aufgabenklasse C
-2026-02-13 21:22:34,142 [MainThread] 
+2026-02-14 14:49:04,530 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 10 Aufgaben
 ============================================================
-2026-02-13 21:22:34,143 [ThreadPoolExecutor-11_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 1' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:34,143 [ThreadPoolExecutor-11_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 2' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:34,144 [ThreadPoolExecutor-11_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 3' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:34,146 [ThreadPoolExecutor-11_4] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 5' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:34,146 [ThreadPoolExecutor-11_5] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 6' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:34,147 [ThreadPoolExecutor-11_6] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 7' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:34,423 [ThreadPoolExecutor-11_0] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 9' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:34,423 [MainThread]   Task 'Workload Unit 1' done (completed)
-2026-02-13 21:22:34,494 [ThreadPoolExecutor-11_5] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 10' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:34,710 [MainThread]   Task 'Workload Unit 2' done (completed)
-2026-02-13 21:22:34,711 [MainThread]   Task 'Workload Unit 3' done (completed)
-2026-02-13 21:22:34,748 [ThreadPoolExecutor-11_3] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 4' (wait=0.603s, find=0.000s)
-2026-02-13 21:22:34,799 [ThreadPoolExecutor-11_7] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 8' (wait=0.652s, find=0.000s)
-2026-02-13 21:22:35,313 [MainThread]   Task 'Workload Unit 4' done (completed)
-2026-02-13 21:22:35,314 [MainThread]   Task 'Workload Unit 5' done (completed)
-2026-02-13 21:22:35,314 [MainThread]   Task 'Workload Unit 6' done (completed)
-2026-02-13 21:22:35,314 [MainThread]   Task 'Workload Unit 7' done (completed)
-2026-02-13 21:22:35,314 [MainThread]   Task 'Workload Unit 8' done (completed)
-2026-02-13 21:22:35,314 [MainThread]   Task 'Workload Unit 9' done (completed)
-2026-02-13 21:22:35,314 [MainThread]   Task 'Workload Unit 10' done (completed)
-2026-02-13 21:22:35,315 [MainThread] 
+2026-02-14 14:49:04,531 [ThreadPoolExecutor-11_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 1' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:04,531 [ThreadPoolExecutor-11_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 2' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:04,532 [ThreadPoolExecutor-11_2] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 3' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:04,534 [ThreadPoolExecutor-11_4] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 5' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:04,535 [ThreadPoolExecutor-11_5] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 6' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:04,536 [ThreadPoolExecutor-11_6] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 7' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:07,635 [ThreadPoolExecutor-11_0] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 9' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:07,635 [MainThread]   Task 'Workload Unit 1' done (completed)
+2026-02-14 14:49:07,756 [ThreadPoolExecutor-11_6] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 10' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:07,874 [ThreadPoolExecutor-11_1] Task C2 failed: Agent worker-0 failed on task C2
+2026-02-14 14:49:07,875 [MainThread]   Task 'Workload Unit 2' done (failed)
+2026-02-14 14:49:07,886 [ThreadPoolExecutor-11_3] Task 'Workload Unit 4' skipped: dependency failed
+2026-02-14 14:49:07,928 [MainThread]   Task 'Workload Unit 3' done (completed)
+2026-02-14 14:49:07,928 [MainThread]   Task 'Workload Unit 4' done (failed)
+2026-02-14 14:49:07,928 [MainThread]   Task 'Workload Unit 5' done (completed)
+2026-02-14 14:49:07,930 [MainThread]   Task 'Workload Unit 6' done (completed)
+2026-02-14 14:49:07,930 [MainThread]   Task 'Workload Unit 7' done (completed)
+2026-02-14 14:49:07,938 [ThreadPoolExecutor-11_7] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 8' (wait=3.402s, find=0.000s)
+2026-02-14 14:49:08,273 [ThreadPoolExecutor-11_7] Task C8 failed: Agent worker-0 failed on task C8
+2026-02-14 14:49:08,273 [MainThread]   Task 'Workload Unit 8' done (failed)
+2026-02-14 14:49:08,945 [MainThread]   Task 'Workload Unit 9' done (completed)
+2026-02-14 14:49:08,946 [MainThread]   Task 'Workload Unit 10' done (completed)
+2026-02-14 14:49:08,946 [MainThread] 
 ============================================================
-2026-02-13 21:22:35,315 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Rollenbasiert)
-2026-02-13 21:22:35,315 [MainThread] ============================================================
-2026-02-13 21:22:35,315 [MainThread]   Gesamtlatenz:              1.173s
-2026-02-13 21:22:35,315 [MainThread]   Aufgaben gesamt:           10
-2026-02-13 21:22:35,316 [MainThread]   Aufgaben abgeschlossen:    10
-2026-02-13 21:22:35,316 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:35,316 [MainThread]   Nachrichten gesamt:        20
-2026-02-13 21:22:35,316 [MainThread]   Delegations-Overhead:      1.255s
-2026-02-13 21:22:35,316 [MainThread]   Bottleneck-Events:         25
-2026-02-13 21:22:35,317 [MainThread]   Agenten eingesetzt:        4
-2026-02-13 21:22:35,317 [MainThread] 
+2026-02-14 14:49:08,946 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Rollenbasiert)
+2026-02-14 14:49:08,946 [MainThread] ============================================================
+2026-02-14 14:49:08,947 [MainThread]   Gesamtlatenz:              4.416s
+2026-02-14 14:49:08,947 [MainThread]   Aufgaben gesamt:           10
+2026-02-14 14:49:08,947 [MainThread]   Aufgaben abgeschlossen:    7
+2026-02-14 14:49:08,947 [MainThread]   Aufgaben fehlgeschlagen:   3
+2026-02-14 14:49:08,947 [MainThread]   Nachrichten gesamt:        18
+2026-02-14 14:49:08,948 [MainThread]   Delegations-Overhead:      3.402s
+2026-02-14 14:49:08,948 [MainThread]   Bottleneck-Events:         23
+2026-02-14 14:49:08,948 [MainThread]   Agenten eingesetzt:        4
+2026-02-14 14:49:08,948 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:35,317 [MainThread]     worker-0: 100.0%
-2026-02-13 21:22:35,317 [MainThread]     worker-1: 100.0%
-2026-02-13 21:22:35,318 [MainThread]     worker-2: 67.3%
-2026-02-13 21:22:35,318 [MainThread]     worker-3: 59.3%
-2026-02-13 21:22:35,318 [MainThread] 
-  Durchschnittl. Auslastung:  81.7%
-2026-02-13 21:22:35,318 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:35,319 [MainThread]   Durchsatz:                  8.53 Aufgaben/s
-2026-02-13 21:22:35,319 [MainThread] ============================================================
+2026-02-14 14:49:08,948 [MainThread]     worker-0: 20.3%
+2026-02-14 14:49:08,948 [MainThread]     worker-1: 23.0%
+2026-02-14 14:49:08,948 [MainThread]     worker-2: 21.5%
+2026-02-14 14:49:08,949 [MainThread]     worker-3: 29.7%
+2026-02-14 14:49:08,949 [MainThread] 
+  Durchschnittl. Auslastung:  23.6%
+2026-02-14 14:49:08,949 [MainThread]   Erfolgsrate:                70.0%
+2026-02-14 14:49:08,949 [MainThread]   Durchsatz:                  1.59 Aufgaben/s
+2026-02-14 14:49:08,950 [MainThread] ============================================================
 
-2026-02-13 21:22:35,319 [MainThread] 
+2026-02-14 14:49:08,950 [MainThread] 
 >>> Durchlauf 3/5 fuer Aufgabenklasse C
-2026-02-13 21:22:35,319 [MainThread] 
+2026-02-14 14:49:08,950 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 10 Aufgaben
 ============================================================
-2026-02-13 21:22:35,320 [ThreadPoolExecutor-12_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 1' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:35,321 [ThreadPoolExecutor-12_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 2' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:35,322 [ThreadPoolExecutor-12_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 3' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:35,323 [ThreadPoolExecutor-12_4] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 5' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:35,323 [ThreadPoolExecutor-12_5] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 6' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:35,324 [ThreadPoolExecutor-12_6] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 7' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:35,634 [ThreadPoolExecutor-12_5] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 9' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:35,667 [ThreadPoolExecutor-12_4] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 10' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:35,675 [ThreadPoolExecutor-12_7] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 8' (wait=0.351s, find=0.000s)
-2026-02-13 21:22:35,974 [MainThread]   Task 'Workload Unit 1' done (completed)
-2026-02-13 21:22:35,974 [MainThread]   Task 'Workload Unit 2' done (completed)
-2026-02-13 21:22:35,975 [ThreadPoolExecutor-12_3] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 4' (wait=0.652s, find=0.000s)
-2026-02-13 21:22:36,379 [MainThread]   Task 'Workload Unit 3' done (completed)
-2026-02-13 21:22:36,400 [MainThread]   Task 'Workload Unit 4' done (completed)
-2026-02-13 21:22:36,400 [MainThread]   Task 'Workload Unit 5' done (completed)
-2026-02-13 21:22:36,400 [MainThread]   Task 'Workload Unit 6' done (completed)
-2026-02-13 21:22:36,400 [MainThread]   Task 'Workload Unit 7' done (completed)
-2026-02-13 21:22:36,400 [MainThread]   Task 'Workload Unit 8' done (completed)
-2026-02-13 21:22:36,400 [MainThread]   Task 'Workload Unit 9' done (completed)
-2026-02-13 21:22:36,400 [MainThread]   Task 'Workload Unit 10' done (completed)
-2026-02-13 21:22:36,401 [MainThread] 
+2026-02-14 14:49:08,951 [ThreadPoolExecutor-12_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 1' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:08,951 [ThreadPoolExecutor-12_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 2' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:08,952 [ThreadPoolExecutor-12_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 3' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:08,953 [ThreadPoolExecutor-12_4] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 5' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:08,954 [ThreadPoolExecutor-12_5] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 6' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:08,954 [ThreadPoolExecutor-12_6] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 7' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:09,391 [ThreadPoolExecutor-12_6] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 10' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:09,395 [ThreadPoolExecutor-12_1] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 9' (wait=0.000s, find=0.050s)
+2026-02-14 14:49:09,452 [MainThread]   Task 'Workload Unit 1' done (completed)
+2026-02-14 14:49:09,452 [MainThread]   Task 'Workload Unit 2' done (completed)
+2026-02-14 14:49:09,454 [ThreadPoolExecutor-12_3] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 4' (wait=0.501s, find=0.000s)
+2026-02-14 14:49:09,656 [ThreadPoolExecutor-12_7] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 8' (wait=0.701s, find=0.000s)
+2026-02-14 14:49:09,836 [MainThread]   Task 'Workload Unit 3' done (completed)
+2026-02-14 14:49:09,836 [MainThread]   Task 'Workload Unit 4' done (completed)
+2026-02-14 14:49:09,836 [MainThread]   Task 'Workload Unit 5' done (completed)
+2026-02-14 14:49:09,836 [MainThread]   Task 'Workload Unit 6' done (completed)
+2026-02-14 14:49:09,836 [MainThread]   Task 'Workload Unit 7' done (completed)
+2026-02-14 14:49:10,415 [MainThread]   Task 'Workload Unit 8' done (completed)
+2026-02-14 14:49:10,415 [MainThread]   Task 'Workload Unit 9' done (completed)
+2026-02-14 14:49:10,415 [MainThread]   Task 'Workload Unit 10' done (completed)
+2026-02-14 14:49:10,415 [MainThread] 
 ============================================================
-2026-02-13 21:22:36,401 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Rollenbasiert)
-2026-02-13 21:22:36,401 [MainThread] ============================================================
-2026-02-13 21:22:36,401 [MainThread]   Gesamtlatenz:              1.081s
-2026-02-13 21:22:36,401 [MainThread]   Aufgaben gesamt:           10
-2026-02-13 21:22:36,401 [MainThread]   Aufgaben abgeschlossen:    10
-2026-02-13 21:22:36,402 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:36,402 [MainThread]   Nachrichten gesamt:        20
-2026-02-13 21:22:36,402 [MainThread]   Delegations-Overhead:      1.003s
-2026-02-13 21:22:36,402 [MainThread]   Bottleneck-Events:         20
-2026-02-13 21:22:36,402 [MainThread]   Agenten eingesetzt:        4
-2026-02-13 21:22:36,402 [MainThread] 
+2026-02-14 14:49:10,416 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Rollenbasiert)
+2026-02-14 14:49:10,416 [MainThread] ============================================================
+2026-02-14 14:49:10,416 [MainThread]   Gesamtlatenz:              1.465s
+2026-02-14 14:49:10,416 [MainThread]   Aufgaben gesamt:           10
+2026-02-14 14:49:10,416 [MainThread]   Aufgaben abgeschlossen:    10
+2026-02-14 14:49:10,416 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:49:10,417 [MainThread]   Nachrichten gesamt:        20
+2026-02-14 14:49:10,417 [MainThread]   Delegations-Overhead:      1.253s
+2026-02-14 14:49:10,417 [MainThread]   Bottleneck-Events:         25
+2026-02-14 14:49:10,417 [MainThread]   Agenten eingesetzt:        4
+2026-02-14 14:49:10,417 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:36,402 [MainThread]     worker-0: 94.3%
-2026-02-13 21:22:36,403 [MainThread]     worker-1: 100.0%
-2026-02-13 21:22:36,403 [MainThread]     worker-2: 100.0%
-2026-02-13 21:22:36,403 [MainThread]     worker-3: 76.8%
-2026-02-13 21:22:36,403 [MainThread] 
-  Durchschnittl. Auslastung:  92.8%
-2026-02-13 21:22:36,403 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:36,403 [MainThread]   Durchsatz:                  9.25 Aufgaben/s
-2026-02-13 21:22:36,403 [MainThread] ============================================================
+2026-02-14 14:49:10,417 [MainThread]     worker-0: 84.3%
+2026-02-14 14:49:10,418 [MainThread]     worker-1: 60.2%
+2026-02-14 14:49:10,418 [MainThread]     worker-2: 100.0%
+2026-02-14 14:49:10,418 [MainThread]     worker-3: 89.2%
+2026-02-14 14:49:10,418 [MainThread] 
+  Durchschnittl. Auslastung:  83.4%
+2026-02-14 14:49:10,418 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:49:10,418 [MainThread]   Durchsatz:                  6.82 Aufgaben/s
+2026-02-14 14:49:10,419 [MainThread] ============================================================
 
-2026-02-13 21:22:36,404 [MainThread] 
+2026-02-14 14:49:10,419 [MainThread] 
 >>> Durchlauf 4/5 fuer Aufgabenklasse C
-2026-02-13 21:22:36,404 [MainThread] 
+2026-02-14 14:49:10,419 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 10 Aufgaben
 ============================================================
-2026-02-13 21:22:36,405 [ThreadPoolExecutor-13_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 1' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:36,406 [ThreadPoolExecutor-13_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 2' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:36,407 [ThreadPoolExecutor-13_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 3' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:36,408 [ThreadPoolExecutor-13_4] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 5' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:36,409 [ThreadPoolExecutor-13_5] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 6' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:36,410 [ThreadPoolExecutor-13_6] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 7' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:36,857 [ThreadPoolExecutor-13_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 9' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:36,860 [ThreadPoolExecutor-13_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 10' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:36,884 [ThreadPoolExecutor-13_6] Task C7 failed: Agent worker-3 failed on task C7
-2026-02-13 21:22:37,310 [MainThread]   Task 'Workload Unit 1' done (completed)
-2026-02-13 21:22:37,310 [ThreadPoolExecutor-13_3] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 4' (wait=0.903s, find=0.000s)
-2026-02-13 21:22:37,310 [MainThread]   Task 'Workload Unit 2' done (completed)
-2026-02-13 21:22:37,310 [MainThread]   Task 'Workload Unit 3' done (completed)
-2026-02-13 21:22:37,564 [ThreadPoolExecutor-13_7] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 8' (wait=1.153s, find=0.000s)
-2026-02-13 21:22:37,809 [MainThread]   Task 'Workload Unit 4' done (completed)
-2026-02-13 21:22:37,810 [MainThread]   Task 'Workload Unit 5' done (completed)
-2026-02-13 21:22:37,810 [MainThread]   Task 'Workload Unit 6' done (completed)
-2026-02-13 21:22:37,810 [MainThread]   Task 'Workload Unit 7' done (failed)
-2026-02-13 21:22:38,407 [ThreadPoolExecutor-13_7] Task C8 failed: Agent worker-2 failed on task C8
-2026-02-13 21:22:38,407 [MainThread]   Task 'Workload Unit 8' done (failed)
-2026-02-13 21:22:38,407 [MainThread]   Task 'Workload Unit 9' done (completed)
-2026-02-13 21:22:38,407 [MainThread]   Task 'Workload Unit 10' done (completed)
-2026-02-13 21:22:38,408 [MainThread] 
+2026-02-14 14:49:10,420 [ThreadPoolExecutor-13_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 1' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:10,420 [ThreadPoolExecutor-13_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 2' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:10,421 [ThreadPoolExecutor-13_2] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 3' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:10,422 [ThreadPoolExecutor-13_4] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 5' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:10,423 [ThreadPoolExecutor-13_5] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 6' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:10,423 [ThreadPoolExecutor-13_6] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 7' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:10,688 [ThreadPoolExecutor-13_0] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 9' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:10,688 [MainThread]   Task 'Workload Unit 1' done (completed)
+2026-02-14 14:49:11,027 [ThreadPoolExecutor-13_4] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 10' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:11,053 [MainThread]   Task 'Workload Unit 2' done (completed)
+2026-02-14 14:49:11,073 [ThreadPoolExecutor-13_3] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 4' (wait=0.651s, find=0.000s)
+2026-02-14 14:49:11,122 [MainThread]   Task 'Workload Unit 3' done (completed)
+2026-02-14 14:49:11,376 [ThreadPoolExecutor-13_7] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 8' (wait=0.952s, find=0.000s)
+2026-02-14 14:49:11,528 [MainThread]   Task 'Workload Unit 4' done (completed)
+2026-02-14 14:49:11,529 [MainThread]   Task 'Workload Unit 5' done (completed)
+2026-02-14 14:49:11,529 [MainThread]   Task 'Workload Unit 6' done (completed)
+2026-02-14 14:49:11,529 [MainThread]   Task 'Workload Unit 7' done (completed)
+2026-02-14 14:49:12,358 [MainThread]   Task 'Workload Unit 8' done (completed)
+2026-02-14 14:49:12,358 [MainThread]   Task 'Workload Unit 9' done (completed)
+2026-02-14 14:49:12,358 [MainThread]   Task 'Workload Unit 10' done (completed)
+2026-02-14 14:49:12,358 [MainThread] 
 ============================================================
-2026-02-13 21:22:38,408 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Rollenbasiert)
-2026-02-13 21:22:38,408 [MainThread] ============================================================
-2026-02-13 21:22:38,408 [MainThread]   Gesamtlatenz:              2.004s
-2026-02-13 21:22:38,408 [MainThread]   Aufgaben gesamt:           10
-2026-02-13 21:22:38,408 [MainThread]   Aufgaben abgeschlossen:    8
-2026-02-13 21:22:38,409 [MainThread]   Aufgaben fehlgeschlagen:   2
-2026-02-13 21:22:38,409 [MainThread]   Nachrichten gesamt:        20
-2026-02-13 21:22:38,409 [MainThread]   Delegations-Overhead:      2.056s
-2026-02-13 21:22:38,409 [MainThread]   Bottleneck-Events:         41
-2026-02-13 21:22:38,409 [MainThread]   Agenten eingesetzt:        4
-2026-02-13 21:22:38,410 [MainThread] 
+2026-02-14 14:49:12,359 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Rollenbasiert)
+2026-02-14 14:49:12,359 [MainThread] ============================================================
+2026-02-14 14:49:12,359 [MainThread]   Gesamtlatenz:              1.939s
+2026-02-14 14:49:12,359 [MainThread]   Aufgaben gesamt:           10
+2026-02-14 14:49:12,359 [MainThread]   Aufgaben abgeschlossen:    10
+2026-02-14 14:49:12,359 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:49:12,360 [MainThread]   Nachrichten gesamt:        20
+2026-02-14 14:49:12,360 [MainThread]   Delegations-Overhead:      1.604s
+2026-02-14 14:49:12,360 [MainThread]   Bottleneck-Events:         32
+2026-02-14 14:49:12,360 [MainThread]   Agenten eingesetzt:        4
+2026-02-14 14:49:12,360 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:38,410 [MainThread]     worker-0: 100.0%
-2026-02-13 21:22:38,410 [MainThread]     worker-1: 64.1%
-2026-02-13 21:22:38,410 [MainThread]     worker-2: 85.5%
-2026-02-13 21:22:38,410 [MainThread]     worker-3: 24.9%
-2026-02-13 21:22:38,410 [MainThread] 
-  Durchschnittl. Auslastung:  68.6%
-2026-02-13 21:22:38,411 [MainThread]   Erfolgsrate:                80.0%
-2026-02-13 21:22:38,411 [MainThread]   Durchsatz:                  3.99 Aufgaben/s
-2026-02-13 21:22:38,411 [MainThread] ============================================================
+2026-02-14 14:49:12,360 [MainThread]     worker-0: 100.0%
+2026-02-14 14:49:12,361 [MainThread]     worker-1: 100.0%
+2026-02-14 14:49:12,361 [MainThread]     worker-2: 85.3%
+2026-02-14 14:49:12,361 [MainThread]     worker-3: 37.4%
+2026-02-14 14:49:12,361 [MainThread] 
+  Durchschnittl. Auslastung:  80.7%
+2026-02-14 14:49:12,361 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:49:12,361 [MainThread]   Durchsatz:                  5.16 Aufgaben/s
+2026-02-14 14:49:12,362 [MainThread] ============================================================
 
-2026-02-13 21:22:38,411 [MainThread] 
+2026-02-14 14:49:12,362 [MainThread] 
 >>> Durchlauf 5/5 fuer Aufgabenklasse C
-2026-02-13 21:22:38,411 [MainThread] 
+2026-02-14 14:49:12,362 [MainThread] 
 ============================================================
 ROLLENBASIERTES MUSTER – Starte 10 Aufgaben
 ============================================================
-2026-02-13 21:22:38,412 [ThreadPoolExecutor-14_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 1' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:38,413 [ThreadPoolExecutor-14_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 2' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:38,414 [ThreadPoolExecutor-14_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 3' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:38,415 [ThreadPoolExecutor-14_4] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 5' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:38,415 [ThreadPoolExecutor-14_5] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 6' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:38,416 [ThreadPoolExecutor-14_6] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 7' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:38,981 [ThreadPoolExecutor-14_6] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 10' (wait=0.000s, find=0.000s)
-2026-02-13 21:22:39,008 [ThreadPoolExecutor-14_5] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 9' (wait=0.000s, find=0.151s)
-2026-02-13 21:22:39,024 [MainThread]   Task 'Workload Unit 1' done (completed)
-2026-02-13 21:22:39,190 [MainThread]   Task 'Workload Unit 2' done (completed)
-2026-02-13 21:22:39,217 [ThreadPoolExecutor-14_3] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 4' (wait=0.803s, find=0.000s)
-2026-02-13 21:22:39,273 [MainThread]   Task 'Workload Unit 3' done (completed)
-2026-02-13 21:22:39,319 [ThreadPoolExecutor-14_7] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 8' (wait=0.902s, find=0.000s)
-2026-02-13 21:22:40,168 [MainThread]   Task 'Workload Unit 4' done (completed)
-2026-02-13 21:22:40,168 [MainThread]   Task 'Workload Unit 5' done (completed)
-2026-02-13 21:22:40,168 [MainThread]   Task 'Workload Unit 6' done (completed)
-2026-02-13 21:22:40,169 [MainThread]   Task 'Workload Unit 7' done (completed)
-2026-02-13 21:22:40,169 [MainThread]   Task 'Workload Unit 8' done (completed)
-2026-02-13 21:22:40,169 [MainThread]   Task 'Workload Unit 9' done (completed)
-2026-02-13 21:22:40,169 [MainThread]   Task 'Workload Unit 10' done (completed)
-2026-02-13 21:22:40,169 [MainThread] 
+2026-02-14 14:49:12,363 [ThreadPoolExecutor-14_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 1' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:12,364 [ThreadPoolExecutor-14_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 2' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:12,364 [ThreadPoolExecutor-14_2] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 3' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:12,365 [ThreadPoolExecutor-14_4] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 5' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:12,365 [ThreadPoolExecutor-14_5] Dispatcher -> 'worker-2' (role=worker) fuer 'Workload Unit 6' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:12,366 [ThreadPoolExecutor-14_6] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 7' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:12,598 [ThreadPoolExecutor-14_1] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 9' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:13,028 [ThreadPoolExecutor-14_0] Dispatcher -> 'worker-0' (role=worker) fuer 'Workload Unit 10' (wait=0.000s, find=0.000s)
+2026-02-14 14:49:13,028 [MainThread]   Task 'Workload Unit 1' done (completed)
+2026-02-14 14:49:13,028 [MainThread]   Task 'Workload Unit 2' done (completed)
+2026-02-14 14:49:13,066 [ThreadPoolExecutor-14_3] Dispatcher -> 'worker-3' (role=worker) fuer 'Workload Unit 4' (wait=0.701s, find=0.000s)
+2026-02-14 14:49:13,088 [MainThread]   Task 'Workload Unit 3' done (completed)
+2026-02-14 14:49:13,518 [ThreadPoolExecutor-14_7] Dispatcher -> 'worker-1' (role=worker) fuer 'Workload Unit 8' (wait=1.152s, find=0.000s)
+2026-02-14 14:49:13,873 [MainThread]   Task 'Workload Unit 4' done (completed)
+2026-02-14 14:49:13,874 [MainThread]   Task 'Workload Unit 5' done (completed)
+2026-02-14 14:49:13,874 [MainThread]   Task 'Workload Unit 6' done (completed)
+2026-02-14 14:49:13,874 [MainThread]   Task 'Workload Unit 7' done (completed)
+2026-02-14 14:49:14,369 [MainThread]   Task 'Workload Unit 8' done (completed)
+2026-02-14 14:49:14,370 [MainThread]   Task 'Workload Unit 9' done (completed)
+2026-02-14 14:49:14,370 [MainThread]   Task 'Workload Unit 10' done (completed)
+2026-02-14 14:49:14,370 [MainThread] 
 ============================================================
-2026-02-13 21:22:40,170 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Rollenbasiert)
-2026-02-13 21:22:40,170 [MainThread] ============================================================
-2026-02-13 21:22:40,170 [MainThread]   Gesamtlatenz:              1.758s
-2026-02-13 21:22:40,170 [MainThread]   Aufgaben gesamt:           10
-2026-02-13 21:22:40,171 [MainThread]   Aufgaben abgeschlossen:    10
-2026-02-13 21:22:40,171 [MainThread]   Aufgaben fehlgeschlagen:   0
-2026-02-13 21:22:40,171 [MainThread]   Nachrichten gesamt:        20
-2026-02-13 21:22:40,171 [MainThread]   Delegations-Overhead:      1.855s
-2026-02-13 21:22:40,171 [MainThread]   Bottleneck-Events:         37
-2026-02-13 21:22:40,172 [MainThread]   Agenten eingesetzt:        4
-2026-02-13 21:22:40,172 [MainThread] 
+2026-02-14 14:49:14,370 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Rollenbasiert)
+2026-02-14 14:49:14,370 [MainThread] ============================================================
+2026-02-14 14:49:14,371 [MainThread]   Gesamtlatenz:              2.008s
+2026-02-14 14:49:14,371 [MainThread]   Aufgaben gesamt:           10
+2026-02-14 14:49:14,371 [MainThread]   Aufgaben abgeschlossen:    10
+2026-02-14 14:49:14,371 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 14:49:14,371 [MainThread]   Nachrichten gesamt:        20
+2026-02-14 14:49:14,371 [MainThread]   Delegations-Overhead:      1.853s
+2026-02-14 14:49:14,372 [MainThread]   Bottleneck-Events:         37
+2026-02-14 14:49:14,372 [MainThread]   Agenten eingesetzt:        4
+2026-02-14 14:49:14,372 [MainThread] 
   --- Agentenauslastung ---
-2026-02-13 21:22:40,172 [MainThread]     worker-0: 100.0%
-2026-02-13 21:22:40,172 [MainThread]     worker-1: 91.2%
-2026-02-13 21:22:40,172 [MainThread]     worker-2: 74.0%
-2026-02-13 21:22:40,173 [MainThread]     worker-3: 91.3%
-2026-02-13 21:22:40,173 [MainThread] 
-  Durchschnittl. Auslastung:  89.1%
-2026-02-13 21:22:40,173 [MainThread]   Erfolgsrate:                100.0%
-2026-02-13 21:22:40,173 [MainThread]   Durchsatz:                  5.69 Aufgaben/s
-2026-02-13 21:22:40,174 [MainThread] ============================================================
+2026-02-14 14:49:14,372 [MainThread]     worker-0: 95.5%
+2026-02-14 14:49:14,372 [MainThread]     worker-1: 78.4%
+2026-02-14 14:49:14,373 [MainThread]     worker-2: 100.0%
+2026-02-14 14:49:14,373 [MainThread]     worker-3: 74.3%
+2026-02-14 14:49:14,373 [MainThread] 
+  Durchschnittl. Auslastung:  87.1%
+2026-02-14 14:49:14,373 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 14:49:14,373 [MainThread]   Durchsatz:                  4.98 Aufgaben/s
+2026-02-14 14:49:14,374 [MainThread] ============================================================
 
-2026-02-13 21:22:40,174 [MainThread] 
+2026-02-14 14:49:14,374 [MainThread] 
 ************************************************************
-2026-02-13 21:22:40,174 [MainThread]   DURCHSCHNITT Aufgabenklasse C (5 Durchlaeufe)
-2026-02-13 21:22:40,174 [MainThread]   Avg Latenz:      1.466s
-2026-02-13 21:22:40,175 [MainThread]   Avg Erfolgsrate: 96.0%
-2026-02-13 21:22:40,175 [MainThread]   Avg Nachrichten: 20
-2026-02-13 21:22:40,175 [MainThread] ************************************************************
+2026-02-14 14:49:14,374 [MainThread]   DURCHSCHNITT Aufgabenklasse C (5 Durchlaeufe)
+2026-02-14 14:49:14,374 [MainThread]   Avg Latenz:      2.330s
+2026-02-14 14:49:14,374 [MainThread]   Avg Erfolgsrate: 92.0%
+2026-02-14 14:49:14,375 [MainThread]   Avg Nachrichten: 20
+2026-02-14 14:49:14,375 [MainThread] ************************************************************
 
